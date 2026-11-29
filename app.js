@@ -11,6 +11,11 @@ const CATEGORIES = [
     icon: "☀️"
   },
   {
+    id: "reprogramacao",
+    name: "Quebra de Padrões & Contratos",
+    icon: "✨"
+  },
+  {
     id: "corpo",
     name: "Corpo & Psicossomática",
     icon: "🌿"
@@ -214,8 +219,79 @@ const AUDIOS_DATA = [
     subtitle: "Flexibilidade emocional & fluidez",
     src: "",
     duration: "--:--",
-    defaultLoop: true,
+    defaultLoop: false,
     available: false,
+    lyrics: []
+  },
+  {
+    id: 20,
+    title: "Eu Me Libero (Da Defesa à Soberania)",
+    category: "reprogramacao",
+    categoryLabel: "Quebra de Padrões & Contratos",
+    subtitle: "Elaboração de mandatos familiares e escassez aprendida",
+    src: "",
+    duration: "--:--",
+    defaultLoop: false,
+    available: false,
+    isPremium: true,
+    buyUrl: "https://pay.hotmart.com/seu-link-aqui",
+    lyrics: [
+      { time: 0, text: "Recite junto comigo:" },
+      { time: 3, text: "Que eu possa elaborar o que em mim ainda se repete em silêncio, aquilo que foi herdado sem escolha." },
+      { time: 10, text: "Que eu reconheça as identificações antigas, os mandatos familiares e os discursos culturais..." },
+      { time: 17, text: "...que ligaram o desejar à culpa, o merecer ao excesso e o crescer à ruptura com quem me constituiu." },
+      { time: 26, text: "Que eu compreenda que meu cérebro aprendeu a antecipar a escassez e o perigo..." },
+      { time: 33, text: "...e que essas expectativas, úteis um dia, hoje se repetem sem que eu as escolha." },
+      { time: 41, text: "Que as defesas que me protegeram do medo e da vergonha possam se afrouxar com segurança..." },
+      { time: 48, text: "...e que a memória deixe de ser repetição automática para ser reconsolidada com um novo sentido." },
+      { time: 57, text: "Que eu possa sentir o que antes só se defendia, porque é o afeto que dá direção ao meu desejo..." },
+      { time: 66, text: "...e que o meu sistema de busca e curiosidade volte a se orientar ao que quero construir, e não apenas ao que preciso evitar." },
+      { time: 76, text: "Que novas experiências, repetidas e sustentadas, atualizem o que aprendi..." },
+      { time: 83, text: "...e que meus recursos — materiais, simbólicos e afetivos — circulem sem se cristalizar em rigidez, compulsão ou evitação." },
+      { time: 94, text: "E que o crescer não apague minha história..." },
+      { time: 98, text: "...mas transforme o que antes me prendia em posição de sujeito. ✨" }
+    ]
+  },
+  {
+    id: 21,
+    title: "Ressignificação: 'Tudo o que vem fácil, vai fácil'",
+    category: "reprogramacao",
+    categoryLabel: "Quebra de Padrões & Contratos",
+    subtitle: "Desconstruindo crenças de escassez e sofrimento no receber",
+    src: "",
+    duration: "--:--",
+    defaultLoop: false,
+    available: false,
+    isPremium: true,
+    buyUrl: "https://pay.hotmart.com/seu-link-aqui",
+    lyrics: []
+  },
+  {
+    id: 22,
+    title: "Ressignificação: 'Quem muito ri, muito chora'",
+    category: "reprogramacao",
+    categoryLabel: "Quebra de Padrões & Contratos",
+    subtitle: "Liberação do medo da alegria, do sucesso e da celebração",
+    src: "",
+    duration: "--:--",
+    defaultLoop: false,
+    available: false,
+    isPremium: true,
+    buyUrl: "https://pay.hotmart.com/seu-link-aqui",
+    lyrics: []
+  },
+  {
+    id: 23,
+    title: "Quebra de Contratos Inconscientes de Lealdade",
+    category: "reprogramacao",
+    categoryLabel: "Quebra de Padrões & Contratos",
+    subtitle: "Crescer e prosperar sem trair quem veio antes",
+    src: "",
+    duration: "--:--",
+    defaultLoop: false,
+    available: false,
+    isPremium: true,
+    buyUrl: "https://pay.hotmart.com/seu-link-aqui",
     lyrics: []
   },
   {
