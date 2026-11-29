@@ -69,7 +69,7 @@ const AUDIOS_DATA = [
     subtitle: "Autoconfiança & poder interior",
     src: "áudios/2- Eu sou capaz.m4a",
     duration: "05:07",
-    defaultLoop: true,
+    defaultLoop: false,
     available: false,
     releaseDate: "2026-11-27T00:00:00-03:00", // Libera automaticamente dia 27/11
     releaseDateLabel: "27 de Novembro",
@@ -136,12 +136,63 @@ const AUDIOS_DATA = [
     title: "Eu Me Permito Receber",
     category: "despertar",
     categoryLabel: "Despertar Matinal",
-    subtitle: "Merecimento e receptividade",
-    src: "",
-    duration: "--:--",
-    defaultLoop: true,
+    subtitle: "Merecimento, receptividade & comandos subliminares",
+    src: "áudios/3- Eu me permito receber.m4a",
+    duration: "04:33",
+    defaultLoop: false,
     available: false,
-    lyrics: []
+    releaseDate: "2026-12-04T00:00:00-03:00", // Libera automaticamente dia 04/12
+    releaseDateLabel: "04 de Dezembro",
+    subliminalNote: "🎧 Contém frequências e comandos subliminares de fundo. Ouça de preferência com fones de ouvido.",
+    lyrics: [
+      { time: 0, text: "Bom dia!" },
+      { time: 2, text: "Vamos começar pelas mãos?" },
+      { time: 4, text: "Feche as duas mãos com força, como quem segura algo que não quer largar." },
+      { time: 10, text: "Perceba o braço, o ombro, o maxilar... Quando uma parte do corpo se fecha, o resto costuma acompanhar." },
+      { time: 17, text: "Agora abra as mãos devagar, com as palmas para cima." },
+      { time: 22, text: "Sinta a diferença." },
+      { time: 24, text: "Inspire... e solte o ar mais devagar do que entrou." },
+      { time: 31, text: "Hoje o tema é receber:" },
+      { time: 34, text: "Um elogio, uma ajuda, uma oportunidade, um descanso..." },
+      { time: 40, text: "Muita gente tem dificuldade nisso. E quase nunca é por falta de merecimento: é por hábito." },
+      { time: 46, text: "O cérebro vive fazendo previsões com base no que você já viveu. Como recebe informação demais, ele filtra:" },
+      { time: 53, text: "Dá atenção ao que acha que importa para você e deixa o resto passar despercebido. Isso se chama atenção seletiva." },
+      { time: 60, text: "Quando a gente passa muito tempo em alerta, esperando o pior, o filtro aprende a deixar passar o que é ameaça e a barrar o que é bom." },
+      { time: 69, text: "E o corpo participa: ombros altos, maxilar travado, respiração curta... O cérebro lê isso como: proteja-se. E não como: receba." },
+      { time: 78, text: "Então eu te pergunto: o que o seu corpo faz quando algo bom chega? Ele abre ou se contrai?" },
+      { time: 86, text: "Solte o maxilar. Deixe a língua descansar. Ombros longe das orelhas. Mantenha as mãos abertas." },
+      { time: 94, text: "Agora repita comigo — em voz alta ou só por dentro, mas sentindo:" },
+      { time: 99, text: "Eu me permito receber." },
+      { time: 101, text: "Eu me permito receber." },
+      { time: 104, text: "Eu me permito receber ajuda, reconhecimento e boas oportunidades, com gratidão." },
+      { time: 112, text: "Percebeu algo no corpo? Uma resistência? Um aperto? Ou um alívio?" },
+      { time: 117, text: "Qualquer reação está certa. Ela só mostra onde o hábito de se proteger ainda é forte." },
+      { time: 124, text: "Agora, deixe as perguntas trabalharem. Não precisa responder. Apenas solte e permita que a informação venha à tona:" },
+      { time: 134, text: "O que a vida já me ofereceu e eu deixei passar sem notar?" },
+      { time: 139, text: "O que se abriria na minha vida se eu parasse de recusar o que é bom?" },
+      { time: 144, text: "Quem eu seria se receber fosse tão natural quanto respirar?" },
+      { time: 149, text: "Que parte de mim aprendeu que receber tem um preço?" },
+      { time: 154, text: "O que eu poderia viver hoje se eu me permitisse aceitar mais do que eu acho que mereço?" },
+      { time: 161, text: "Se uma porta já estivesse aberta para mim agora, o que eu faria ao atravessá-la?" },
+      { time: 168, text: "Se eu pudesse receber sem culpa, o que eu aceitaria hoje?" },
+      { time: 173, text: "Continue de olhos fechados. Agora imagine o seu dia:" },
+      { time: 177, text: "Alguém te faz um elogio, oferece ajuda ou uma oportunidade aparece..." },
+      { time: 183, text: "E veja você ali: de corpo aberto, respiração tranquila, agradecendo de verdade — sem diminuir, sem desviar o assunto." },
+      { time: 194, text: "Onde essa abertura aparece no seu corpo? No peito? Nas mãos? No rosto?" },
+      { time: 202, text: "Fique com essa sensação." },
+      { time: 204, text: "Agora vem a parte que faz diferença: hoje, uma vez, você vai aceitar sem recusar." },
+      { time: 212, text: "Pode ser um elogio, uma ajuda ou uma pausa. Escolha agora qual vai ser." },
+      { time: 219, text: "E quando o impulso de recusar aparecer, respire, abra as mãos e diga apenas: Aceito. Com gratidão." },
+      { time: 230, text: "Cada vez que você recebe, o cérebro registra: isso é seguro para mim." },
+      { time: 235, text: "Para fechar, repita comigo:" },
+      { time: 238, text: "Eu mereço o que é bom e eu aceito." },
+      { time: 242, text: "O meu corpo está aberto para o que vem." },
+      { time: 245, text: "Eu recebo com leveza e sem culpa." },
+      { time: 250, text: "Inspire fundo mais uma vez..." },
+      { time: 255, text: "E ao soltar o ar, volte devagar para este lugar. Mexa os dedos das mãos, dos pés... e abra os olhos quando sentir que é hora." },
+      { time: 265, text: "Hoje, deixe as mãos abertas." },
+      { time: 268, text: "Bom dia! ✨" }
+    ]
   },
   {
     id: 4,
@@ -340,7 +391,14 @@ if (menuToggleBtn) {
 }
 
 // Checar se algum áudio já atingiu a data de liberação automática
+// (ou se está rodando localmente no seu computador para você pré-visualizar antes de publicar)
 function isAudioUnlocked(item) {
+  // Se estiver abrindo o arquivo localmente no computador, libera todos os que têm áudio anexado
+  const isLocalPreview = window.location.protocol === 'file:' || 
+                         window.location.hostname === 'localhost' || 
+                         window.location.hostname === '127.0.0.1';
+  if (isLocalPreview && item.src && !item.isPremium) return true;
+
   if (item.available) return true;
   if (item.releaseDate) {
     const now = new Date();
@@ -373,10 +431,10 @@ function renderGrid() {
     // Status / Badges no topo do Card
     let topBadgeHtml = '';
     if (item.isPremium) {
-      topBadgeHtml = `<span class="card-status-badge badge-premium">🔒 Exclusivo</span>`;
+      topBadgeHtml = `<span class="card-status-badge badge-premium">👑 Exclusivo</span>`;
     } else if (!unlocked) {
       if (item.releaseDateLabel) {
-        topBadgeHtml = `<span class="card-status-badge badge-soon">📅 Disponível em ${item.releaseDateLabel}</span>`;
+        topBadgeHtml = `<span class="card-status-badge badge-soon">📅 Em ${item.releaseDateLabel}</span>`;
       } else {
         topBadgeHtml = `<span class="card-status-badge badge-soon">✨ Em breve</span>`;
       }
@@ -387,14 +445,14 @@ function renderGrid() {
     }
 
     const playBtnIcon = item.isPremium
-      ? `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>`
+      ? `<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/></svg>`
       : (isCurrentActive 
           ? '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>'
           : '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>');
 
     let durationLabel = 'Áudio em produção';
     if (item.isPremium) {
-      durationLabel = 'Áudio em produção • Desbloquear';
+      durationLabel = '👑 Assinatura • Desbloquear';
     } else if (unlocked) {
       durationLabel = item.duration;
     } else if (item.releaseDateLabel) {
@@ -452,8 +510,8 @@ function showPremiumModal(item) {
   modal.innerHTML = `
     <div class="premium-backdrop"></div>
     <div class="premium-card">
-      <div class="premium-icon">🌿</div>
-      <span class="premium-tag">EXCLUSIVO • PSICOSSOMÁTICA & CORPO</span>
+      <div class="premium-icon">👑</div>
+      <span class="premium-tag">EXCLUSIVO • ÁUDIO PREMIUM</span>
       <h3>${item.title}</h3>
       <p class="premium-desc">${item.subtitle}</p>
       
@@ -463,12 +521,12 @@ function showPremiumModal(item) {
       </div>
 
       <div class="premium-status-box">
-        🛠️ <em>Este áudio está em gravação & produção final.</em>
+        🛠️ <em>Este áudio faz parte da área exclusiva para alunas e assinantes.</em>
       </div>
 
       <div class="premium-actions">
         <button class="btn-buy" onclick="window.open('${item.buyUrl}', '_blank')">
-          Garantir Acesso / Desbloquear ✨
+          👑 Desbloquear com Assinatura
         </button>
         <button class="btn-close-premium">Voltar</button>
       </div>
@@ -512,7 +570,7 @@ function playTrack(index) {
     console.error("Erro ao reproduzir áudio:", err);
   });
 
-  renderLyrics(track.lyrics);
+  renderLyrics(track.lyrics, track.subliminalNote);
   updateActiveCards();
 }
 
@@ -624,10 +682,18 @@ function formatTime(seconds) {
 // =========================================
 // Sincronização de Letras Estilo Spotify
 // =========================================
-function renderLyrics(lyrics) {
+function renderLyrics(lyrics, subliminalNote) {
   lyricsScrollArea.innerHTML = '';
   currentLyricElements = [];
   activeLyricIndex = -1;
+
+  // Se houver nota especial / subliminar da autora, adiciona no topo
+  if (subliminalNote) {
+    const noteEl = document.createElement('div');
+    noteEl.className = 'subliminal-banner';
+    noteEl.innerHTML = subliminalNote;
+    lyricsScrollArea.appendChild(noteEl);
+  }
 
   if (!lyrics || lyrics.length === 0) {
     lyricsScrollArea.innerHTML = `
