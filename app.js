@@ -507,8 +507,14 @@ function renderGrid() {
 
     // Status / Badges no topo do Card
     let topBadgeHtml = '';
+    const isLocalPreview = window.location.protocol === 'file:' || 
+                           window.location.hostname === 'localhost' || 
+                           window.location.hostname === '127.0.0.1';
+
     if (item.isPremium) {
-      topBadgeHtml = `<span class="card-status-badge badge-premium">👑 Exclusivo</span>`;
+      topBadgeHtml = isLocalPreview && item.src 
+        ? `<span class="card-status-badge badge-ready">👑 Teste Liberado</span>`
+        : `<span class="card-status-badge badge-premium">👑 Exclusivo</span>`;
     } else if (!unlocked) {
       if (item.releaseDateLabel) {
         topBadgeHtml = `<span class="card-status-badge badge-soon">📅 Em ${item.releaseDateLabel}</span>`;
@@ -521,14 +527,16 @@ function renderGrid() {
       topBadgeHtml = `<span class="card-status-badge badge-ready">Ativo</span>`;
     }
 
-    const playBtnIcon = item.isPremium
+    const showLock = item.isPremium && !(isLocalPreview && item.src);
+
+    const playBtnIcon = showLock
       ? `<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/></svg>`
       : (isCurrentActive 
           ? '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>'
           : '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>');
 
     let durationLabel = 'Áudio em produção';
-    if (item.isPremium) {
+    if (showLock) {
       durationLabel = '👑 Assinatura • Desbloquear';
     } else if (unlocked) {
       durationLabel = item.duration;
@@ -538,7 +546,7 @@ function renderGrid() {
 
     card.innerHTML = `
       ${topBadgeHtml}
-      <button class="card-play-btn ${item.isPremium ? 'card-lock-btn' : ''}" aria-label="${item.isPremium ? 'Desbloquear' : 'Tocar'} ${item.title}">
+      <button class="card-play-btn ${showLock ? 'card-lock-btn' : ''}" aria-label="${showLock ? 'Desbloquear' : 'Tocar'} ${item.title}">
         ${playBtnIcon}
       </button>
       <div class="card-meta-tag">${item.categoryLabel}</div>
@@ -548,6 +556,11 @@ function renderGrid() {
     `;
 
     card.addEventListener('click', () => {
+      // Se tiver arquivo de áudio carregado e estiver desbloqueado, toca direto!
+      if (unlocked && item.src) {
+        playTrack(realIndex);
+        return;
+      }
       if (item.isPremium) {
         showPremiumModal(item);
         return;
