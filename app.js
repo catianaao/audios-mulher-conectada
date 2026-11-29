@@ -229,27 +229,28 @@ const AUDIOS_DATA = [
     category: "reprogramacao",
     categoryLabel: "Quebra de Padrões & Contratos",
     subtitle: "Elaboração de mandatos familiares e escassez aprendida",
-    src: "",
-    duration: "--:--",
+    src: "áudios/Eu me Libero.m4a",
+    duration: "01:45",
     defaultLoop: false,
     available: false,
     isPremium: true,
     buyUrl: "https://pay.hotmart.com/seu-link-aqui",
     lyrics: [
       { time: 0, text: "Recite junto comigo:" },
-      { time: 3, text: "Que eu possa elaborar o que em mim ainda se repete em silêncio, aquilo que foi herdado sem escolha." },
-      { time: 10, text: "Que eu reconheça as identificações antigas, os mandatos familiares e os discursos culturais..." },
-      { time: 17, text: "...que ligaram o desejar à culpa, o merecer ao excesso e o crescer à ruptura com quem me constituiu." },
-      { time: 26, text: "Que eu compreenda que meu cérebro aprendeu a antecipar a escassez e o perigo..." },
-      { time: 33, text: "...e que essas expectativas, úteis um dia, hoje se repetem sem que eu as escolha." },
-      { time: 41, text: "Que as defesas que me protegeram do medo e da vergonha possam se afrouxar com segurança..." },
-      { time: 48, text: "...e que a memória deixe de ser repetição automática para ser reconsolidada com um novo sentido." },
-      { time: 57, text: "Que eu possa sentir o que antes só se defendia, porque é o afeto que dá direção ao meu desejo..." },
-      { time: 66, text: "...e que o meu sistema de busca e curiosidade volte a se orientar ao que quero construir, e não apenas ao que preciso evitar." },
+      { time: 3, text: "Que eu possa elaborar o que em mim ainda se repete em silêncio..." },
+      { time: 8, text: "...aquilo que foi herdado sem escolha." },
+      { time: 13, text: "Que eu reconheça as identificações antigas, os mandatos familiares e os discursos culturais..." },
+      { time: 20, text: "...que ligaram o desejar à culpa, o merecer ao excesso e o crescer à ruptura com quem me constituiu." },
+      { time: 30, text: "Que eu compreenda que meu cérebro aprendeu a antecipar a escassez e o perigo..." },
+      { time: 36, text: "...e que essas expectativas, úteis um dia, hoje se repetem sem que eu as escolha." },
+      { time: 43, text: "Que as defesas que me protegeram do medo e da vergonha possam se afrouxar com segurança..." },
+      { time: 50, text: "...e que a memória deixe de ser repetição automática para ser reconsolidada com um novo sentido." },
+      { time: 58, text: "Que eu possa sentir o que antes só se defendia, porque é o afeto que dá direção ao meu desejo..." },
+      { time: 67, text: "...e que o meu sistema de busca e curiosidade volte a se orientar ao que quero construir, e não apenas ao que preciso evitar." },
       { time: 76, text: "Que novas experiências, repetidas e sustentadas, atualizem o que aprendi..." },
       { time: 83, text: "...e que meus recursos — materiais, simbólicos e afetivos — circulem sem se cristalizar em rigidez, compulsão ou evitação." },
-      { time: 94, text: "E que o crescer não apague minha história..." },
-      { time: 98, text: "...mas transforme o que antes me prendia em posição de sujeito. ✨" }
+      { time: 93, text: "E que o crescer não apague minha história..." },
+      { time: 97, text: "...mas transforme o que antes me prendia em posição de sujeito. ✨" }
     ]
   },
   {
@@ -469,11 +470,11 @@ if (menuToggleBtn) {
 // Checar se algum áudio já atingiu a data de liberação automática
 // (ou se está rodando localmente no seu computador para você pré-visualizar antes de publicar)
 function isAudioUnlocked(item) {
-  // Se estiver abrindo o arquivo localmente no computador, libera todos os que têm áudio anexado
+  // Se estiver abrindo o arquivo localmente no computador, libera todos os que têm arquivo gravado
   const isLocalPreview = window.location.protocol === 'file:' || 
                          window.location.hostname === 'localhost' || 
                          window.location.hostname === '127.0.0.1';
-  if (isLocalPreview && item.src && !item.isPremium) return true;
+  if (isLocalPreview && item.src) return true;
 
   if (item.available) return true;
   if (item.releaseDate) {
