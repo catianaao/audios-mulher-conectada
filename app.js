@@ -235,6 +235,7 @@ const AUDIOS_DATA = [
     available: false,
     isPremium: true,
     buyUrl: "https://pay.hotmart.com/seu-link-aqui",
+    subliminalNote: "🎧 Contém frequências e comandos subliminares de fundo. Ouça de preferência com fones de ouvido.",
     lyrics: [
       { time: 0, text: "Recite junto comigo:" },
       { time: 3, text: "Que eu possa elaborar o que em mim ainda se repete em silêncio..." },
