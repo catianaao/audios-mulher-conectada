@@ -325,12 +325,58 @@ const AUDIOS_DATA = [
     title: "Eu Acolho Minhas Emoções",
     category: "despertar",
     categoryLabel: "Despertar Matinal",
-    subtitle: "Autorregulação e harmonia interna",
-    src: "",
-    duration: "--:--",
-    defaultLoop: true,
+    subtitle: "Autorregulação, granularidade & escuta interna",
+    src: "áudios/Eu acolho minhas emoções.m4a",
+    duration: "04:30",
+    defaultLoop: false,
     available: false,
-    lyrics: []
+    lyrics: [
+      { time: 0, text: "Bom dia!" },
+      { time: 2, text: "Vou começar com uma pergunta:" },
+      { time: 4, text: "Como você está? De verdade." },
+      { time: 8, text: "Não a resposta de sempre — aquele 'bem', correndo, 'tudo certo'..." },
+      { time: 13, text: "A resposta que o seu corpo daria. Então, vamos ouvi-lo." },
+      { time: 18, text: "Deixe o ar sair pela boca, devagar, como quem suspira." },
+      { time: 26, text: "E leve a atenção para o peito e a barriga... Sem mudar nada, só escutando." },
+      { time: 33, text: "Existe uma ideia que a neurociência vem mostrando:" },
+      { time: 36, text: "As emoções que a gente não percebe continuam trabalhando, só que nos bastidores." },
+      { time: 43, text: "Pense nelas como um mensageiro batendo à porta: se você não atende, ele não vai embora — ele bate mais forte." },
+      { time: 51, text: "Aquela irritação sem motivo, o cansaço que o sono não resolve, o aperto antes de uma reunião..." },
+      { time: 59, text: "...podem ser batidas na porta. E atender não significa abrir a casa e deixar tudo entrar: significa ouvir o que o mensageiro veio dizer." },
+      { time: 70, text: "Hoje o exercício é este: dar um nome mais preciso ao que você sente." },
+      { time: 76, text: "Os estudos sobre granularidade emocional sugerem que isso ajuda a regular as emoções." },
+      { time: 84, text: "Não é a mesma coisa sentir 'estou mal' e sentir 'sinto frustração porque ninguém me ouviu'." },
+      { time: 92, text: "Então tente: qual foi a palavra que veio primeiro para como você está? Mal? Cansaço? Estresse?" },
+      { time: 101, text: "Agora procure uma palavra mais exata no lugar dessa:" },
+      { time: 105, text: "Será que é decepção? Sobrecarga? Insegurança? Solidão? Culpa?" },
+      { time: 112, text: "Ou até alívio, ou alegria, que você nem se deu conta?" },
+      { time: 117, text: "Onde essa emoção mora no corpo? Aperta? Pesa? Queima? Vibra?" },
+      { time: 125, text: "Agora uma pergunta importante:" },
+      { time: 128, text: "A ciência fala em contágio emocional: a gente absorve o clima de quem está por perto, muitas vezes sem perceber." },
+      { time: 136, text: "A pressa de alguém, a preocupação de um familiar, o peso de um ambiente..." },
+      { time: 141, text: "Então pergunte por dentro: isso nasceu em mim, ou eu peguei de fora?" },
+      { time: 149, text: "Se veio de fora, reconheça, respire e deixe sair junto com o ar." },
+      { time: 155, text: "Se é sua, ela merece ser ouvida. Fique com ela por um instante, como quem escuta um amigo, sem corrigir e sem dar conselho." },
+      { time: 164, text: "Agora deixe as perguntas trabalharem. Apenas solte e permita que a informação venha à tona:" },
+      { time: 172, text: "O que essa emoção está protegendo em mim?" },
+      { time: 177, text: "Em que momento da minha vida eu aprendi que sentir isso era fraqueza, exagero ou perigo?" },
+      { time: 184, text: "Se essa emoção pudesse falar, que necessidade antiga ela estaria tentando me mostrar?" },
+      { time: 191, text: "Que parte de mim está esperando há muito tempo para ser ouvida?" },
+      { time: 196, text: "O que eu viveria hoje se me permitisse sentir sem me julgar?" },
+      { time: 201, text: "Se eu tratasse o que sinto com a mesma gentileza que tenho com quem amo, o que diria a mim agora?" },
+      { time: 208, text: "Agora repita comigo — em voz alta ou só por dentro:" },
+      { time: 212, text: "Eu escuto o que eu sinto." },
+      { time: 215, text: "Sentir não é fraqueza. É informação." },
+      { time: 219, text: "Eu posso sentir e, ao mesmo tempo, escolher o que fazer." },
+      { time: 224, text: "Leve esta prática para o dia: quando uma emoção bater à porta, pare por 10 segundos e procure a palavra mais exata para ela." },
+      { time: 232, text: "E se pergunte: isso é meu ou veio de fora?" },
+      { time: 235, text: "Não precisa ser perfeita — só mais precisa do que 'estou mal'." },
+      { time: 240, text: "Cada vez que você faz isso, o cérebro aprende que sentir e continuar de pé podem acontecer juntos." },
+      { time: 247, text: "Inspire fundo... e solte." },
+      { time: 254, text: "Quando sentir que é hora, abra os olhos e leve a mão ao peito, em sinal de gentileza." },
+      { time: 259, text: "Que o seu dia tenha espaço para tudo o que você sentir." },
+      { time: 262, text: "Bom dia! ✨" }
+    ]
   },
   {
     id: 9,
@@ -343,6 +389,54 @@ const AUDIOS_DATA = [
     defaultLoop: true,
     available: false,
     lyrics: []
+  },
+  {
+    id: 14,
+    title: "Eu Me Acalmo Agora",
+    category: "corpo",
+    categoryLabel: "Corpo & Psicossomática",
+    subtitle: "Alívio imediato da ansiedade, desativação do alarme & presença",
+    src: "áudios/Eu Me Acalmo Agora (ansiedade).m4a",
+    duration: "04:20",
+    defaultLoop: false,
+    available: true,
+    subliminalNote: "🎧 Contém frequências integrativas e comandos subliminares de fundo. Ouça de preferência com fones de ouvido.",
+    lyrics: [
+      { time: 0, text: "Eu estou aqui com você." },
+      { time: 3, text: "O que você está sentindo é real e é desconfortável." },
+      { time: 9, text: "Mas você não está em perigo agora." },
+      { time: 12, text: "O seu corpo disparou um alarme. Só isso." },
+      { time: 17, text: "Esse alarme tem começo, meio e fim. E vamos ajudar o corpo a desligá-lo." },
+      { time: 24, text: "Você não precisa fazer nada além de me acompanhar." },
+      { time: 29, text: "Se puder, apoie os pés no chão. Sinta o peso do corpo sendo sustentado: a cadeira, a cama, o chão... Você está apoiado(a)." },
+      { time: 45, text: "Vamos respirar juntos:" },
+      { time: 49, text: "Inspire pelo nariz contando até quatro: 1... 2... 3... 4." },
+      { time: 58, text: "Agora solte pela boca, bem devagar, contando até seis: 1... 2... 3... 4... 5... 6." },
+      { time: 112, text: "Quando a expiração é mais longa que a inspiração, o corpo recebe o sinal de que pode baixar o alarme." },
+      { time: 121, text: "De novo: inspire... 2... 3... 4... E solte... 2... 3... 4... 5... 6." },
+      { time: 136, text: "Mais uma vez: inspire... 2... 3... 4... E solte... 2... 3... 4... 5... 6." },
+      { time: 151, text: "Muito bem. Continue no seu ritmo." },
+      { time: 156, text: "Agora, vamos trazer a atenção para o que está ao redor. Pode abrir os olhos." },
+      { time: 203, text: "Olhe devagar e encontre 5 coisas que você vê. Escolha uma por uma, sem pressa." },
+      { time: 213, text: "Agora encontre 4 coisas que você pode tocar: a textura da roupa, a superfície sob as mãos..." },
+      { time: 223, text: "3 sons que você consegue ouvir: perto ou longe." },
+      { time: 230, text: "2 coisas que você consegue cheirar, ou imagine o seu cheiro favorito." },
+      { time: 238, text: "E 1 coisa que você sente no gosto, ou apenas engula devagar." },
+      { time: 245, text: "Você acabou de trazer a atenção do alarme para o presente. É assim que a mente volta para o chão." },
+      { time: 252, text: "Solte o maxilar. Solte os ombros. Deixe as mãos abertas." },
+      { time: 300, text: "Inspire... 2... 3... 4... E solte devagar... 2... 3... 4... 5... 6." },
+      { time: 316, text: "Agora, repita comigo — em voz alta ou só por dentro:" },
+      { time: 321, text: "Eu estou seguro(a) agora." },
+      { time: 325, text: "Essa ansiedade vai diminuir." },
+      { time: 329, text: "O meu corpo sabe se acalmar." },
+      { time: 333, text: "Eu já passei por isso antes. E eu estou aqui." },
+      { time: 336, text: "Eu respiro. E eu volto para o presente." },
+      { time: 340, text: "Perceba como o corpo está agora: talvez um pouco mais leve, talvez ainda com alguma agitação. Os dois estão certos." },
+      { time: 352, text: "Se precisar, volte a este áudio quantas vezes quiser." },
+      { time: 356, text: "Inspire fundo mais uma vez... e solte devagar." },
+      { time: 406, text: "Quando sentir que é hora, volte com calma." },
+      { time: 410, text: "Você não está sozinho(a). ✨" }
+    ]
   },
   {
     id: 11,
@@ -858,3 +952,84 @@ btnMainPlay.addEventListener('click', togglePlayPause);
 // Inicia aplicação
 renderCategories();
 renderGrid();
+setupCreatorDashboard();
+
+// =========================================
+// Painel da Criadora (Visível apenas localmente)
+// =========================================
+function setupCreatorDashboard() {
+  const isLocal = window.location.protocol === 'file:' || 
+                  window.location.hostname === 'localhost' || 
+                  window.location.hostname === '127.0.0.1';
+  if (!isLocal) return;
+
+  const container = document.getElementById('creatorBadgeContainer');
+  if (!container) return;
+
+  container.innerHTML = `
+    <button class="creator-btn" id="btnOpenCreatorPanel" title="Ver progresso de produção dos áudios">
+      📋 Painel da Criadora
+    </button>
+  `;
+
+  document.getElementById('btnOpenCreatorPanel').addEventListener('click', showCreatorModal);
+}
+
+function showCreatorModal() {
+  const modal = document.createElement('div');
+  modal.className = 'premium-modal open';
+
+  const readyAudios = AUDIOS_DATA.filter(a => a.available && a.src);
+  const scheduledAudios = AUDIOS_DATA.filter(a => a.releaseDate && a.src);
+  const standbyAudios = AUDIOS_DATA.filter(a => !a.available && !a.releaseDate && a.src);
+  const missingAudios = AUDIOS_DATA.filter(a => !a.src);
+
+  modal.innerHTML = `
+    <div class="premium-backdrop"></div>
+    <div class="premium-card creator-panel-card">
+      <div class="premium-icon">📋</div>
+      <span class="premium-tag">VISÃO EXCLUSIVA DA CRIADORA</span>
+      <h3 style="font-size: 1.6rem; margin: 4px 0 14px;">Status de Gravação & Produção</h3>
+
+      <div class="creator-summary-grid">
+        <div class="creator-box box-ready">
+          <strong>🟢 Ativos no Ar (${readyAudios.length})</strong>
+          <ul>
+            ${readyAudios.map(a => `<li>${a.title}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="creator-box box-scheduled">
+          <strong>📅 Agendados (${scheduledAudios.length})</strong>
+          <ul>
+            ${scheduledAudios.map(a => `<li>${a.title} <em>(${a.releaseDateLabel})</em></li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="creator-box box-standby">
+          <strong>🎙️ Gravados (Em Espera) (${standbyAudios.length})</strong>
+          <ul>
+            ${standbyAudios.map(a => `<li>${a.title} ${a.isPremium ? '👑' : ''}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="creator-box box-missing">
+          <strong>📝 Falta Gravar (${missingAudios.length})</strong>
+          <ul>
+            ${missingAudios.map(a => `<li>${a.title} ${a.isPremium ? '👑' : ''}</li>`).join('')}
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top: 18px;">
+        <button class="btn-close-premium" style="width: 100%;">Fechar Painel</button>
+      </div>
+    </div>
+  `;
+
+  document.body.appendChild(modal);
+
+  const closeFn = () => modal.remove();
+  modal.querySelector('.premium-backdrop').addEventListener('click', closeFn);
+  modal.querySelector('.btn-close-premium').addEventListener('click', closeFn);
+}

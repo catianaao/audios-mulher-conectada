@@ -483,7 +483,95 @@ body {
   color: var(--primary-pink-dark);
 }
 
-/* Botão Play do Card */
+/* Botão e Painel da Criadora */
+#creatorBadgeContainer {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 6px;
+}
+
+.creator-btn {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px dashed var(--primary-pink);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--primary-pink-dark);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(229, 130, 157, 0.15);
+  transition: all 0.2s ease;
+}
+
+.creator-btn:hover {
+  background: var(--primary-pink);
+  color: white;
+  border-style: solid;
+}
+
+.creator-panel-card {
+  max-width: 580px;
+  text-align: left;
+}
+
+.creator-summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 14px;
+  max-height: 55vh;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.creator-box {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 14px;
+  padding: 12px;
+  font-size: 0.8rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.creator-box strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.84rem;
+}
+
+.creator-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.creator-box li {
+  padding-left: 12px;
+  position: relative;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.creator-box li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--primary-pink);
+}
+
+.box-ready { border-left: 4px solid #2E7D32; }
+.box-scheduled { border-left: 4px solid #1976D2; }
+.box-standby { border-left: 4px solid #E65100; }
+.box-missing { border-left: 4px solid #B71C1C; }
+
+@media (max-width: 600px) {
+  .creator-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
 .card-play-btn {
   width: 58px;
   height: 58px;
