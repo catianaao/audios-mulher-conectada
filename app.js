@@ -392,14 +392,16 @@ const AUDIOS_DATA = [
   },
   {
     id: 15,
-    title: "Criando Meu Futuro",
+    title: "Tornando o Futuro Familiar",
     category: "despertar",
     categoryLabel: "Despertar Matinal",
     subtitle: "Tornando desejos reais na rotina de uma terça-feira comum",
     src: "áudios/Uma terça feira comum.m4a",
     duration: "06:12",
     defaultLoop: false,
-    available: true,
+    available: false,
+    isPremium: true,
+    buyUrl: "https://pay.hotmart.com/seu-link-aqui",
     subliminalNote: "🎧 Contém frequências e comandos subliminares de fundo. Ouça de preferência com fones de ouvido.",
     lyrics: [
       { time: 0, text: "Antes de começar, deixe o que for esperar, esperar. Se puder, feche os olhos." },
