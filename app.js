@@ -11,6 +11,11 @@ const CATEGORIES = [
     icon: "☀️"
   },
   {
+    id: "nanodesafio",
+    name: "Nanodesafio",
+    icon: "🌟"
+  },
+  {
     id: "reprogramacao",
     name: "Quebra de Padrões & Contratos",
     icon: "✨"
@@ -563,6 +568,57 @@ const AUDIOS_DATA = [
     defaultLoop: true,
     available: false,
     lyrics: []
+  },
+  {
+    id: 16,
+    title: "Eu Ouso Receber",
+    category: "nanodesafio",
+    categoryLabel: "Nanodesafio",
+    subtitle: "Ouça 3 vezes em um dia para expandir seu receber",
+    src: "áudios/eu ouso receber.m4a",
+    duration: "04:18",
+    defaultLoop: false,
+    available: true,
+    subliminalNote: "🎧 Nanodesafio (3x ao dia) • Contém comandos subliminares de fundo. Ouça de preferência com fones de ouvido.",
+    lyrics: [
+      { time: 0, text: "Olá! Onde quer que você esteja agora, este momento é seu." },
+      { time: 5, text: "Este é o seu nanodesafio: Ouse Receber." },
+      { time: 10, text: "Você vai ouvir frases e perguntas curtas. Não precisa responder nada." },
+      { time: 15, text: "Só escute e, se puder, recite junto comigo, combinado?" },
+      { time: 19, text: "Deixe as palavras entrarem enquanto você faz o que estiver fazendo." },
+      { time: 23, text: "Quando o áudio terminar, ouça de novo, até completar três vezes. Vamos começar?" },
+      { time: 30, text: "Deixe que o seu corpo escute o que a sua mente já está pronta para aceitar:" },
+      { time: 36, text: "Eu ouso receber. E tudo o que desejo chega a mim com leveza, prazer e plenitude." },
+      { time: 45, text: "Agora, pense no seu desejo..." },
+      { time: 51, text: "Ele está a caminho. E eu abro as mãos e o coração para acolher." },
+      { time: 57, text: "Eu mereço receber. E hoje eu me permito acolher mais do que o suficiente." },
+      { time: 64, text: "Agora vamos começar a perguntar. Não procure respostas — uma pergunta bem feita já abre espaço sozinha:" },
+      { time: 71, text: "Quantos encantos e maravilhas eu me permito oferecer e acolher hoje?" },
+      { time: 78, text: "Que presença, abertura, clareza e decisões eu preciso assumir hoje para ousar receber muito mais do que o básico?" },
+      { time: 89, text: "Que portas já estão aberta para mim e eu ainda não atravessei por me achar pequena demais para elas?" },
+      { time: 97, text: "Quanto do que eu desejo já está batendo à minha porta, esperando que eu diga sim?" },
+      { time: 104, text: "Muitas vezes, o que a gente deseja já começou a chegar, só não foi notado. Vamos olhar para isso com carinho:" },
+      { time: 112, text: "Que presentes a vida já me entrega todos os dias que eu ainda não percebi como presentes?" },
+      { time: 120, text: "Como isso que já é bom pode se tornar ainda mais bonito do que eu imagino?" },
+      { time: 127, text: "O que eu sei sobre o meu próprio valor que eu ainda não me permiti reconhecer e aceitar?" },
+      { time: 134, text: "De que forma eu posso me agradecer hoje por tudo o que já conquistei e acolhi?" },
+      { time: 141, text: "Agora um pouco mais de coragem. Imagine que ninguém está olhando e que você não precisa provar nada a ninguém:" },
+      { time: 150, text: "O que eu ainda não tive coragem de ser que, se eu tivesse, traria mais leveza, prazer e plenitude para todas as áreas da minha vida?" },
+      { time: 162, text: "Se eu não precisasse merecer nem provar nada, o que eu escolheria receber agora?" },
+      { time: 170, text: "O que eu preciso soltar hoje para que minhas mãos fiquem livres para receber?" },
+      { time: 177, text: "Quase lá! Vamos terminar trazendo leveza para o caminho:" },
+      { time: 181, text: "Como eu posso tornar o caminho até aquilo que escolho mais leve, mais divertido e mais prazeroso?" },
+      { time: 189, text: "Que pequena decisão eu posso tomar agora que abriria espaço para receber algo muito maior?" },
+      { time: 197, text: "Quem eu posso me tornar hoje ao ousar receber que faria da minha vida uma grande celebração?" },
+      { time: 206, text: "Agora vamos fechar com uma liberação. Acompanhe em pensamento, no seu tempo:" },
+      { time: 213, text: "Tudo o que me impede, trava ou adia o meu receber, e que eu carrego como se fosse meu, eu solto agora." },
+      { time: 221, text: "Todas as crenças, decisões, promessas e medos que criaram esse limite: eu libero, eu desfaço, eu dissolvo." },
+      { time: 230, text: "Todos os 'não posso', 'não mereço' e 'ainda não é hora', de qualquer tempo e de qualquer lugar: eu devolvo e deixo ir, mil vezes, de todas as formas, em todas as direções." },
+      { time: 242, text: "E assim é." },
+      { time: 245, text: "Uh! Você ousou. Sinta o espaço que se abriu." },
+      { time: 250, text: "Se este foi o seu primeiro ou segundo ciclo, ouça novamente quando quiser, até completar três vezes." },
+      { time: 256, text: "Quando completar o terceiro, agradeça e deixe chegar. ✨" }
+    ]
   }
 ];
 
