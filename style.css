@@ -241,6 +241,245 @@ body {
   font-size: 1rem;
 }
 
+/* Barra de Busca com Lupa */
+.search-wrapper {
+  position: relative;
+  max-width: 520px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 18px;
+  color: var(--primary-pink-dark);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  padding: 13px 44px 13px 46px;
+  border-radius: 30px;
+  border: 1px solid rgba(229, 130, 157, 0.35);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  box-shadow: 0 6px 20px rgba(200, 120, 145, 0.1);
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.search-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.search-input:focus {
+  border-color: var(--primary-pink);
+  background: #FFF;
+  box-shadow: 0 8px 25px rgba(229, 130, 157, 0.22);
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 14px;
+  background: rgba(229, 130, 157, 0.15);
+  border: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: var(--primary-pink-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.search-clear-btn:hover {
+  background: var(--primary-pink);
+  color: #FFF;
+}
+
+/* Seções de Temas (Estilo Spotify) */
+.audios-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.theme-section {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 22px;
+  padding: 20px 22px;
+  box-shadow: var(--card-shadow);
+}
+
+.theme-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(229, 130, 157, 0.18);
+}
+
+.theme-section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: #3F2A34;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.theme-section-count {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--primary-pink-dark);
+  background: var(--primary-pink-soft);
+  padding: 4px 10px;
+  border-radius: 14px;
+}
+
+.track-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.track-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.track-row:hover {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: rgba(229, 130, 157, 0.35);
+  transform: translateX(3px);
+}
+
+.track-row.active {
+  background: #FFF;
+  border-color: var(--primary-pink);
+  box-shadow: 0 6px 18px rgba(229, 130, 157, 0.2);
+}
+
+.track-row.is-coming-soon {
+  opacity: 0.78;
+}
+
+.track-play-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #FFF 0%, #FFE8EE 100%);
+  color: var(--primary-pink-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 3px 10px rgba(229, 130, 157, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.track-row:hover .track-play-btn,
+.track-row.active .track-play-btn {
+  background: linear-gradient(135deg, var(--primary-pink) 0%, var(--primary-pink-dark) 100%);
+  color: #FFF;
+}
+
+.track-play-btn.card-lock-btn {
+  background: linear-gradient(135deg, #FFFDF8 0%, #FFEFCF 100%);
+  color: #B58014;
+}
+
+.track-row:hover .track-play-btn.card-lock-btn {
+  background: linear-gradient(135deg, #DFAC43 0%, #B88219 100%);
+  color: #FFF;
+}
+
+.track-row-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.track-row-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.track-row.active .track-row-title {
+  color: var(--primary-pink-dark);
+}
+
+.track-row-subtitle {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+
+.track-row-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.track-row-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 12px;
+}
+
+.track-row-duration {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  min-width: 42px;
+  text-align: right;
+}
+
+.empty-search-state {
+  text-align: center;
+  padding: 50px 20px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 22px;
+  color: var(--text-secondary);
+}
+
+.empty-search-state h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
 /* Grade de Cards */
 .audios-grid {
   display: grid;
@@ -1017,43 +1256,45 @@ body {
     margin-bottom: 16px;
   }
 
-  /* Botão Menu com os 3 tracinhos visível no celular */
-  .menu-control-wrapper {
-    display: flex;
-    justify-content: center;
-  }
-
-  /* A lista de temas vira gaveta retrátil */
+  /* Pílulas horizontais deslizáveis estilo Spotify no celular */
   .categories-nav {
-    display: none;
-    flex-direction: column;
-    align-items: stretch;
-    background: rgba(255, 255, 255, 0.94);
-    border: 1px solid rgba(229, 130, 157, 0.35);
-    border-radius: 20px;
-    padding: 12px;
-    margin: 10px auto 20px;
-    max-width: 330px;
-    width: 90%;
-    box-shadow: 0 10px 25px rgba(229, 130, 157, 0.18);
-    backdrop-filter: blur(14px);
-    animation: fadeInMenu 0.25s ease forwards;
-  }
-
-  .categories-nav.open {
     display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 8px;
+    padding: 4px 2px 8px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
   }
 
-  @keyframes fadeInMenu {
-    from { opacity: 0; transform: translateY(-8px); }
-    to { opacity: 1; transform: translateY(0); }
+  .categories-nav::-webkit-scrollbar {
+    display: none;
   }
 
   .category-pill {
-    padding: 11px 16px;
-    font-size: 0.86rem;
-    justify-content: flex-start;
-    border-radius: 14px;
+    padding: 8px 14px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .theme-section {
+    padding: 16px 14px;
+    border-radius: 18px;
+  }
+
+  .theme-section-title {
+    font-size: 1.3rem;
+  }
+
+  .track-row {
+    padding: 8px 10px;
+    gap: 10px;
+  }
+
+  .track-row-duration {
+    display: none;
   }
 
   .audios-grid {

@@ -29,6 +29,16 @@ const CATEGORIES = [
     id: "sono",
     name: "Noite & Sono",
     icon: "🌙"
+  },
+  {
+    id: "oracoes",
+    name: "Orações",
+    icon: "🙏"
+  },
+  {
+    id: "novociclo",
+    name: "Novo Ciclo",
+    icon: "🌱"
   }
 ];
 
@@ -581,43 +591,306 @@ const AUDIOS_DATA = [
     available: true,
     subliminalNote: "🎧 Nanodesafio (3x ao dia) • Contém comandos subliminares de fundo. Ouça de preferência com fones de ouvido.",
     lyrics: [
-      { time: 0, text: "Olá! Onde quer que você esteja agora, este momento é seu." },
-      { time: 5, text: "Este é o seu nanodesafio: Ouse Receber." },
-      { time: 10, text: "Você vai ouvir frases e perguntas curtas. Não precisa responder nada." },
-      { time: 15, text: "Só escute e, se puder, recite junto comigo, combinado?" },
-      { time: 19, text: "Deixe as palavras entrarem enquanto você faz o que estiver fazendo." },
-      { time: 23, text: "Quando o áudio terminar, ouça de novo, até completar três vezes. Vamos começar?" },
-      { time: 30, text: "Deixe que o seu corpo escute o que a sua mente já está pronta para aceitar:" },
-      { time: 36, text: "Eu ouso receber. E tudo o que desejo chega a mim com leveza, prazer e plenitude." },
-      { time: 45, text: "Agora, pense no seu desejo..." },
-      { time: 51, text: "Ele está a caminho. E eu abro as mãos e o coração para acolher." },
-      { time: 57, text: "Eu mereço receber. E hoje eu me permito acolher mais do que o suficiente." },
-      { time: 64, text: "Agora vamos começar a perguntar. Não procure respostas — uma pergunta bem feita já abre espaço sozinha:" },
-      { time: 71, text: "Quantos encantos e maravilhas eu me permito oferecer e acolher hoje?" },
-      { time: 78, text: "Que presença, abertura, clareza e decisões eu preciso assumir hoje para ousar receber muito mais do que o básico?" },
-      { time: 89, text: "Que portas já estão aberta para mim e eu ainda não atravessei por me achar pequena demais para elas?" },
-      { time: 97, text: "Quanto do que eu desejo já está batendo à minha porta, esperando que eu diga sim?" },
-      { time: 104, text: "Muitas vezes, o que a gente deseja já começou a chegar, só não foi notado. Vamos olhar para isso com carinho:" },
-      { time: 112, text: "Que presentes a vida já me entrega todos os dias que eu ainda não percebi como presentes?" },
-      { time: 120, text: "Como isso que já é bom pode se tornar ainda mais bonito do que eu imagino?" },
-      { time: 127, text: "O que eu sei sobre o meu próprio valor que eu ainda não me permiti reconhecer e aceitar?" },
-      { time: 134, text: "De que forma eu posso me agradecer hoje por tudo o que já conquistei e acolhi?" },
-      { time: 141, text: "Agora um pouco mais de coragem. Imagine que ninguém está olhando e que você não precisa provar nada a ninguém:" },
-      { time: 150, text: "O que eu ainda não tive coragem de ser que, se eu tivesse, traria mais leveza, prazer e plenitude para todas as áreas da minha vida?" },
-      { time: 162, text: "Se eu não precisasse merecer nem provar nada, o que eu escolheria receber agora?" },
-      { time: 170, text: "O que eu preciso soltar hoje para que minhas mãos fiquem livres para receber?" },
-      { time: 177, text: "Quase lá! Vamos terminar trazendo leveza para o caminho:" },
-      { time: 181, text: "Como eu posso tornar o caminho até aquilo que escolho mais leve, mais divertido e mais prazeroso?" },
-      { time: 189, text: "Que pequena decisão eu posso tomar agora que abriria espaço para receber algo muito maior?" },
-      { time: 197, text: "Quem eu posso me tornar hoje ao ousar receber que faria da minha vida uma grande celebração?" },
-      { time: 206, text: "Agora vamos fechar com uma liberação. Acompanhe em pensamento, no seu tempo:" },
-      { time: 213, text: "Tudo o que me impede, trava ou adia o meu receber, e que eu carrego como se fosse meu, eu solto agora." },
-      { time: 221, text: "Todas as crenças, decisões, promessas e medos que criaram esse limite: eu libero, eu desfaço, eu dissolvo." },
-      { time: 230, text: "Todos os 'não posso', 'não mereço' e 'ainda não é hora', de qualquer tempo e de qualquer lugar: eu devolvo e deixo ir, mil vezes, de todas as formas, em todas as direções." },
-      { time: 242, text: "E assim é." },
-      { time: 245, text: "Uh! Você ousou. Sinta o espaço que se abriu." },
-      { time: 250, text: "Se este foi o seu primeiro ou segundo ciclo, ouça novamente quando quiser, até completar três vezes." },
-      { time: 256, text: "Quando completar o terceiro, agradeça e deixe chegar. ✨" }
+      { time: 0, text: "Olá!" },
+      { time: 1, text: "Onde que é que você esteja agora?" },
+      { time: 3, text: "Este momento é seu." },
+      { time: 5, text: "Este é o seu \"nano desafio ouse receber\"." },
+      { time: 9, text: "Você vai ouvir frases e perguntas curtas." },
+      { time: 12, text: "Não precisa responder nada." },
+      { time: 13, text: "Só escute e se puder recite junto comigo, cominado." },
+      { time: 17, text: "Deixas palavras entrarem enquanto você faz o que estiver fazendo." },
+      { time: 21, text: "Quando o áudio terminar, ou seja novo." },
+      { time: 23, text: "Até completar três vezes." },
+      { time: 25, text: "Vamos começar?" },
+      { time: 26, text: "Deixe que o seu corpo escute, o que somente já está pronta pra aceitar." },
+      { time: 31, text: "Eu ouzo o receber." },
+      { time: 33, text: "E tudo que desejo chega a mim com leveza, prazer e plenitude." },
+      { time: 39, text: "Agora pense no seu desejo." },
+      { time: 44, text: "Ele está a caminho." },
+      { time: 45, text: "E eu abro as mãos e o coração pra acolher." },
+      { time: 49, text: "Eu mereço receber." },
+      { time: 51, text: "E hoje eu me permito acolher mais do que o suficiente." },
+      { time: 55, text: "Agora vamos começar a perguntar." },
+      { time: 57, text: "Não procure respostas." },
+      { time: 59, text: "Uma pergunta bem feita já abre espaço sozinho." },
+      { time: 63, text: "Quantos encantos e maravilhas eu me permito oferecer e acolher hoje." },
+      { time: 68, text: "Que presença, abertura, clareza e decisões eu preciso assumir hoje pra usar receber muito" },
+      { time: 75, text: "mais do que o básico." },
+      { time: 78, text: "Que portas já estão abertas pra mim e eu ainda não atravesei por me achar pequeno demais" },
+      { time: 83, text: "pra elas." },
+      { time: 85, text: "Quantos do que eu desejo já estava tendo a minha porta, esperando que eu diga assim." },
+      { time: 90, text: "Muitas vezes o que a gente desejo já começou a chegar, só não foi notado." },
+      { time: 95, text: "Vamos olhar pra isso com carinho." },
+      { time: 97, text: "Que presentes a vida já me entrega todos os dias, que eu ainda não percebi como presentes." },
+      { time: 103, text: "Como isso, que já é bom, pode se tornar ainda mais bonito do que eu imagino." },
+      { time: 110, text: "O que eu sei sobre o meu próprio valor, que eu ainda não me permitir reconhecer e aceitar?" },
+      { time: 116, text: "De que forma eu posso me agradecer hoje por tudo que já conquistei e acolhi?" },
+      { time: 121, text: "Agora um pouco mais de coragem." },
+      { time: 125, text: "Imagine que ninguém está olhando e que você não precisa provar nada a ninguém." },
+      { time: 131, text: "O que eu ainda não tive coragem de ser que se eu tivesse, traria mais leveza, prazer" },
+      { time: 136, text: "e plenitude pra todas as áreas da minha vida." },
+      { time: 142, text: "Se eu não precisasse merecer nem provar nada, o que eu escolheria receber agora?" },
+      { time: 150, text: "O que eu preciso soltar hoje, pra que minhas mãos fiquem livres pra receber?" },
+      { time: 157, text: "Quase lá?" },
+      { time: 158, text: "Vamos terminar trazendo leveza pra o caminho." },
+      { time: 162, text: "Como eu posso tornar o caminho até aquilo que escolhe o mais leve, mais divertido e" },
+      { time: 168, text: "mais prazeroso?" },
+      { time: 171, text: "Que pequena decisão eu posso tomar agora que abriria espaço pra receber algo muito maior?" },
+      { time: 178, text: "Quem eu posso me tornar hoje, ao usar receber, que faria da minha vida a uma grande celebração?" },
+      { time: 188, text: "Agora vamos fechar com uma liberação." },
+      { time: 191, text: "Acompanhe em pensamento no seu tempo." },
+      { time: 195, text: "Tudo que me impede, trava ou adia o meu receber e que eu carrego como você fosse" },
+      { time: 200, text: "meu, eu solto agora." },
+      { time: 204, text: "Todas as crenças, decisões, promessas e medos que criaram esse limite, eu libero." },
+      { time: 213, text: "Eu desfaço, eu dissolvo." },
+      { time: 217, text: "Tudo osus não posso, não mereço, e ainda não é hora de qualquer tempo e de qualquer" },
+      { time: 224, text: "lugar." },
+      { time: 225, text: "Eu devolvo e deixo-ia, mil vezes, de todas as fornas, em todas as direções, e assim-á." },
+      { time: 236, text: "Uuh, você ouzou, sinta o espaço que se abriu." },
+      { time: 244, text: "Se este foi o seu primeiro ou segundo ciclo, ou se anovamente quando quiser, até completar" },
+      { time: 250, text: "três vezes." },
+      { time: 252, text: "Quando completar o terceiro, agradeço e deixe chegar." }
+    ]
+  },
+  {
+    id: 24,
+    title: "Oração para noite de Natal",
+    category: "oracoes",
+    categoryLabel: "Orações",
+    subtitle: "Oração especial para a noite de Natal",
+    src: "áudios/Oração Noite de Natal.m4a",
+    duration: "02:25",
+    defaultLoop: false,
+    available: true,
+    lyrics: [
+      { time: 0, text: "Nesta noite de Natal, vamos fazer uma pausa, respirar fundo e agradecer." },
+      { time: 12, text: "\"Bendito seja estu, sem ornossudeus, rei do universo, que faz esprotar o pão da terra e que" },
+      { time: 20, text: "nesta noite nos deste maior presente de todos, o nascimento de Jesus." },
+      { time: 26, text: "Se tivéssemos recebido apenas a alegria de celebrar a tua chegada em balei, já teria nos" },
+      { time: 32, text: "bastado." },
+      { time: 33, text: "Mas tu, nos cercas de vida, de saúde e de pessoas que é mãos.\"" },
+      { time: 40, text: "Abençou as famílias que estão reunidas e as que estão distantes, conforto a quem" },
+      { time: 46, text: "sente saudade, quem perdeu alguém querido, quem enfrenta a solidão nesta noite, que nenhuma" },
+      { time: 53, text: "mesa fique sem pão e quem ninguém se sim desquecido." },
+      { time: 58, text: "Que o Senhor abençou este alimento e guarde este lar, que o Senhor faça a resplandecer o" },
+      { time: 63, text: "seu rosto sobre cada pessoa que nos ouve agora, tem a misericórdia de nós e nos deia" },
+      { time: 69, text: "a sua paz." },
+      { time: 71, text: "A ensina nos a perdoar, na recomeçar e a repartir, não só hoje, mas durante todo o ano que" },
+      { time: 78, text: "virá." },
+      { time: 80, text: "Agora, juntos, vamos rezar a oração que Jesus nos ensinou." },
+      { time: 84, text: "\"Oren, assim, vai nosso que estáis no céu, santificado seja o vosso nome, vem a nosso" },
+      { time: 91, text: "vosso reino, seja feita a vossa vontade, assim na Terra como no céu, o pão nosso de cada" },
+      { time: 99, text: "dia nos dá hoje, perdoar as nossas dívidas, assim como nós perdoamos aos nossos" },
+      { time: 105, text: "devedores, e não nos deixeis cair em tentação, mas livrar nos luar.\"" },
+      { time: 135, text: "[Música]" }
+    ]
+  },
+  {
+    id: 25,
+    title: "1. Eu Encerro o Que Passou",
+    category: "novociclo",
+    categoryLabel: "Novo Ciclo",
+    subtitle: "Fechamento de ciclo e liberação do passado",
+    src: "áudios/1. Eu Encerro o Que Passou (1).m4a",
+    duration: "05:30",
+    defaultLoop: false,
+    available: false,
+    lyrics: [
+      { time: 0, text: "Hoje é dia de encerrar o que passou." },
+      { time: 4, text: "Imagine uma mochila nas suas costas, pesada, carregada com tudo que você viveu neste último" },
+      { time: 11, text: "ciclo." },
+      { time: 13, text: "Conversas que ficaram mal resolvidas, decisões que você ainda revisita." },
+      { time: 19, text: "Expectativas que não se cumpriram, cansaços que você nunca teve tempo de sentir, sinta" },
+      { time: 27, text: "o peso dela agora, nos ombros e no pescoço." },
+      { time: 33, text: "Inspire pelo mariz e solte pela boca, devagar como quem tira a mochila das costas." },
+      { time: 44, text: "Hoje o tema é encerrar, parece simples, mas quase ninguém faz." },
+      { time: 50, text: "A gente começa coisas novas sem fechar as antigas e leva a mochila inteira pro próximo ciclo." },
+      { time: 58, text: "Existe uma pesquisa interessante sobre isso, chamada \"efeito do recomeço\"." },
+      { time: 63, text: "Ela mostra que marcos de tempo, como um novo mês, um aniversário ou uma virada de fase," },
+      { time: 70, text: "ajudam as pessoas a se sentirem mais abertas a mudar." },
+      { time: 74, text: "O cérebro separa a vida em capítulos, e um capítulo novo parece mais possível do que continuar" },
+      { time: 81, text: "de onde parou." },
+      { time: 83, text: "Mas existe um detalhe, o capítulo novo só começa de verdade quando o anterior é fechado" },
+      { time: 89, text: "com consciência." },
+      { time: 90, text: "Então vamos fazer isso agora, com calma." },
+      { time: 95, text: "Leve a atenção para o corpo, perceba onde você carrega esse ciclo que passou, no peito," },
+      { time: 102, text: "nos hombros, num estômago." },
+      { time: 105, text: "Respire até esse lugar, inspire e solte, mais longo do que a inspiração." },
+      { time: 116, text: "Agora, olhe para esse ciclo como quem folhei um livro." },
+      { time: 122, text: "Quais foram os capítulos mais difíceis, e os mais bonitos, onde você riu, aprendeu," },
+      { time: 130, text: "se surpreendeu?" },
+      { time: 133, text: "Agora deixe as perguntas trabalharem." },
+      { time: 135, text: "Não precisa responder, apenas solte, e permita que a informação venha a tona." },
+      { time: 143, text: "O que eu aceito deixar para trás?" },
+      { time: 147, text: "O que eu continuei fazendo neste ciclo só para não decepcionar alguém?" },
+      { time: 153, text: "O que eu chamo de paciência, mas que talvez seja medo de soltar?" },
+      { time: 159, text: "Que versão de mim eu preciso encerrar para que a próxima possa existir?" },
+      { time: 166, text: "O que ficaria leve na minha vida se eu parar-se de carregar isso?" },
+      { time: 171, text: "O que esse ciclo me ensinou que eu não teria aprendido de outra forma?" },
+      { time: 176, text: "Que parte de mim cresceu aqui e merece ser reconhecida?" },
+      { time: 181, text: "Se eu pudesse agradecer a este ciclo por uma única coisa, qual seria?" },
+      { time: 188, text: "Agora faça um pequeno ritual por dentro." },
+      { time: 192, text: "Imagine que você abre a mochila e tira de lá uma coisa de cada vez." },
+      { time: 198, text: "O que ficou mal resolvido, você olha, reconhece e deixa sobre a mesa." },
+      { time: 206, text: "O que você achava que precisava provar, você olha, reconhece e deixa sobre a mesa?" },
+      { time: 213, text: "O que não era seu para carregar?" },
+      { time: 216, text: "Você olha, reconhece e deixa sobre a mesa." },
+      { time: 220, text: "E no fundo da mochila ficam as coisas que valem a pena, o que você aprendeu, quem esteve" },
+      { time: 228, text: "ao seu lado, a força que você descobriu ter, isso você leva." },
+      { time: 235, text: "Sinta o corpo agora, mais leve, onde essa leve aparece?" },
+      { time: 241, text: "Os ombros, no peito, na respiração? Fique com essa sensação." },
+      { time: 248, text: "Agora repita comigo, em voz alta ou só por dentro." },
+      { time: 253, text: "Eu reconheço que vivia, eu agradeço que me ensinou, eu solto o que já cumpriu o seu papel." },
+      { time: 260, text: "Este capítulo termina e eu sigo com o melhor dele." },
+      { time: 264, text: "Por o dia de hoje, uma prática simples." },
+      { time: 267, text: "Escolha uma coisa que você vai encerrar de forma concreta." },
+      { time: 270, text: "Pode ser algo que ninguém mais vê, só você sabia o que é." },
+      { time: 274, text: "Para inspirar, deixar de seguir um perfil que te faz se comparar, silenciar um grupo" },
+      { time: 280, text: "de mensagens que te consome, apagar uma conversantiga que você relei e te machuca, cancelar" },
+      { time: 286, text: "uma senatura que você não usa mais, recusar um compromisso que você aceitou por obrigação," },
+      { time: 292, text: "ou ter aquela conversa que você vem adiando, mas o que veio primeiro a sua mente pode" },
+      { time: 297, text: "ser outra coisa, confine ela." },
+      { time: 301, text: "Só uma." },
+      { time: 302, text: "Escolha agora." },
+      { time: 304, text: "Encerrar não é esquecer, é decidir que aquilo não conduz mais a sua vida." },
+      { time: 310, text: "Inspere fundo e solte de vagar." },
+      { time: 316, text: "Mexa os dedos das mãos, dos pés e abro os olhos quando senti que é hora." },
+      { time: 323, text: "Um capítulo se fecha, o próximo ainda está em branco." }
+    ]
+  },
+  {
+    id: 26,
+    title: "2. Eu Reconheço Meu Caminho",
+    category: "novociclo",
+    categoryLabel: "Novo Ciclo",
+    subtitle: "Clareza e reconhecimento da própria jornada",
+    src: "áudios/2. Eu Reconheço Meu Caminho.m4a",
+    duration: "04:56",
+    defaultLoop: false,
+    available: false,
+    lyrics: [
+      { time: 0, text: "Hoje a dia de reconhecer o caminho que você já fez." },
+      { time: 5, text: "Imagine que você acabou de chegar a um mirante, depois de uma subida longa." },
+      { time: 10, text: "Seu corpo está cansado, mas é um cansaço bom, de quem andou." },
+      { time: 15, text: "Pária aqui, e pela primeira vez, em vez de olhar para o topo que ainda falta, vire-se" },
+      { time: 22, text: "e olhe para trás." },
+      { time: 24, text: "Inspire pelo nariz, e solte pela boca, devagar." },
+      { time: 30, text: "Como quem recupera o fôlego depois da subida." },
+      { time: 33, text: "De novo, inspire, e solte, deixando os ombros de serem." },
+      { time: 41, text: "Existe uma característica do cérebro que explica porque tanta gente nunca se sente chegando lá." },
+      { time: 47, text: "Ela se chama viés de negatividade." },
+      { time: 50, text: "O cérebro dá mais peso ao que deu errado, ao que falta, e ao que ainda não foi feito," },
+      { time: 56, text: "do que ao que deu certo." },
+      { time: 58, text: "Isso protegeu os nossos antepassados, mas hoje faz com que a gente esqueçam quanto já andou," },
+      { time: 65, text: "e só enxergue a distância até o próximo topo." },
+      { time: 68, text: "E há uma pesquisa sobre o princípio do progresso." },
+      { time: 72, text: "Perceber o próprio avanço, o mesmo pequeno, é um dos fatores que mais sustentam a motivação." },
+      { time: 79, text: "Então, reconhecer o caminho não é vaidade, é combustível." },
+      { time: 84, text: "Agora, olha para trás de vagar, onde você estava há um ano, o que naquele tempo parecia impossível" },
+      { time: 94, text: "e hoje é rotina, que dificuldade você atravessou e talvez nunca tenha reconhecido como uma vitória." },
+      { time: 102, text: "Percebam o corpo enquanto você olha, algo se aquece, algo se soltando o peito?" },
+      { time: 110, text: "Agora deixe as perguntas trabalhar, não precisa responder, apenas solte e permita que a informação" },
+      { time: 117, text: "venha à tona." },
+      { time: 120, text: "Que versão de mim lá atrás ficaria surpresa com o que eu já consegui." },
+      { time: 126, text: "Quais foram as decisões, pequenas ou grandes, que me trouxeram até aqui?" },
+      { time: 132, text: "Que força eu usei em momentos difíceis e passei a chamar de obrigação em vez de coragem?" },
+      { time: 139, text: "O que eu aprendi sozinho ou sozinho ou com a ajuda de alguém que hoje me sustenta?" },
+      { time: 145, text: "O que eu diria a quem eu fui no começo dessa subida?" },
+      { time: 149, text: "Se eu me tratasse como alguém que merece reconhecimento, o que eu me diria agora?" },
+      { time: 155, text: "E se o caminho que eu já fiz fosse a prova de que eu consigo continuar?" },
+      { time: 159, text: "Agora, por dentro, façam o gesto simples, leve a mão ao peito e agradeça a você pelo caminho." },
+      { time: 168, text: "Por ter continuado nos dias em que quis parar, por ter voltado depois de cair, por ter" },
+      { time: 174, text: "chegado até aqui, sim tão corpo agora, onde esse reconhecimento parece?" },
+      { time: 180, text: "O peito, na garganta, os olhos, fique com essa sensação." },
+      { time: 187, text: "Agora repita comigo em voz alta ou só por dentro." },
+      { time: 191, text: "Eu reconheço o caminho que eu já fiz, eu honro cada passo, os fáceis e os difíceis" },
+      { time: 198, text: "eu sou a prova de que eu continuo, eu olho para trás com respeito e para frente com" },
+      { time: 205, text: "confiança." },
+      { time: 206, text: "Para o dia de hoje, uma prática simples, escolha três coisas que você já conquistou e" },
+      { time: 213, text: "que você nunca tinha parado para reconhecer, podem ser grandes, podem ser pequenas, podem" },
+      { time: 219, text: "ser coisas que só você sabe, escrevem algum lugar ou diga em voz alta." },
+      { time: 227, text: "Esse vi é outra coisa, diferente de tudo que disse, confia em ela." },
+      { time: 234, text: "Recunhecer não é parar de querer mais, é lembrar de onde você partiu." },
+      { time: 241, text: "Antes de descer do mirante, olhe mais uma vez para o caminho, cada curva dele foi feita" },
+      { time: 247, text: "por você, cada passo, até nos dias em que você não acreditou, isso não aconteceu" },
+      { time: 255, text: "por acaso, foi você, continuando, dia após dia." },
+      { time: 263, text: "Leve-se reconhecimento no peito, como quem guarda algo precioso no poço, um espirifundo" },
+      { time: 272, text: "e solte de vagar." },
+      { time: 276, text: "Mexa os dedos das mãos, dos pés e abra os olhos quando sentirem que é hora, o topo" },
+      { time: 283, text: "ainda tá lá, esperando." },
+      { time: 286, text: "Mas agora você sobe sabendo de onde vem e do que é capaz." }
+    ]
+  },
+  {
+    id: 27,
+    title: "3. Eu Limpo Meu Espaço",
+    category: "novociclo",
+    categoryLabel: "Novo Ciclo",
+    subtitle: "Renovação energética e abertura para o novo",
+    src: "áudios/3. Eu Limpo Meu Espaço.m4a",
+    duration: "05:53",
+    defaultLoop: false,
+    available: false,
+    lyrics: [
+      { time: 0, text: "Hoje é dia de limpar o seu espaço." },
+      { time: 4, text: "Imagine uma casa que ficou fechada por muito tempo." },
+      { time: 9, text: "O ar parado, a luz fraca, poeira sobre os móveis, coisas empilhadas pelos cantos, e você está na porta." },
+      { time: 18, text: "Prestes a entrar." },
+      { time: 21, text: "Inspire pelo nariz e solte pela boca de vagar." },
+      { time: 28, text: "Como quem respira o ar de um lugar novo." },
+      { time: 32, text: "De novo, inspire e solte, deixam do corpo ocupar o espaço." },
+      { time: 41, text: "Existe uma pesquisa interessante sobre o que a desordem faz com o cérebro." },
+      { time: 45, text: "E estudos de neurociência sugerem que tudo que está à vista, mesmo sem que a gente perceba, disputa a nossa atenção." },
+      { time: 53, text: "O cérebro gasta a energia processando aquilo e sobra menos para o que importa." },
+      { time: 58, text: "Isso vale para mente também, tarefas pela metade, conversas não respondidas, decisões adiadas." },
+      { time: 65, text: "A psicologia chama isso de \"pendenças abertas\", e elas tendem a voltar aos pensamentos nos piores momentos." },
+      { time: 72, text: "Um dado curioso, em alguns estudos, só fazer um plano simples para a pendência já reduziu esses pensamentos intrusivos, mesmo sem resolvê-la." },
+      { time: 81, text: "Então, limpar não é só organizar, é devolver a atenção para você." },
+      { time: 86, text: "Agora, volte para aquela casa fechada, você continua na porta com a mão na maçaneta." },
+      { time: 93, text: "Sinta o chão sobre o espécio, sinta o ar parado vindo lá dentro, inspire e ao soltar o ar empurre a porta entre." },
+      { time: 107, text: "Caminha de vagar pelos cómodos, não precisa arrumar nada ainda, só olhar." },
+      { time: 113, text: "E então, abra a primeira janela, deixe a luz entrar." },
+      { time: 118, text: "Essa é a janela da mente, o que está ocupando espaço aí dentro." },
+      { time: 124, text: "Preocupações que se repetem, listas que nunca terminam, pensamentos que giram em círculo, respire até esse lugar." },
+      { time: 136, text: "Inspire e solte, mais longo do que a inspiração." },
+      { time: 145, text: "Abra a segunda janela, essa é a janela do ambiente, a sua casa, a sua mesa, o seu quarto, o que está acumulado ali, esperando uma decisão." },
+      { time: 160, text: "Abra a terceira janela, essa é a janela da rotina e do digital." },
+      { time: 166, text: "O celular cheio, as notificações, os grupos, os compromissos que ocupam a agenda sem ocupar a curação." },
+      { time: 175, text: "Perceba o corpo enquanto as janelas se mabrem, o peito se expande, os ombros descem, a respiração fica mais ampla." },
+      { time: 184, text: "Agora deixe as perguntas trabalharem, não precisa responder, apenas solte e permita que a informação venha a tona." },
+      { time: 193, text: "O que, na minha vida, ocupa espaço sem me devolver nada." },
+      { time: 199, text: "O que eu guardo por culpa e não porque ainda me serve." },
+      { time: 203, text: "Que decisão eu venho adiando e que está pesando mais do que a própria decisão pesaria." },
+      { time: 210, text: "O que eu aceitei na minha rotina, só pra não dizer não." },
+      { time: 214, text: "Se a minha mente fosse um cómodo, o que eu tiraria dele hoje? Que espaço vazio, eu tenho medo de deixar existir." },
+      { time: 224, text: "O que poderia entrar na minha vida, se eu abri-se lugar?" },
+      { time: 228, text: "Agora faça uma pequena limpeza por dentro." },
+      { time: 232, text: "Imagine uma brisa atravessando a casa de uma janela até a outra." },
+      { time: 237, text: "Ela leva a poeira, ela leva o ar parado." },
+      { time: 241, text: "Você não precisa jogar nada fora agora, só abrir espaço." },
+      { time: 246, text: "E onde havia peso, passa a existir, ar." },
+      { time: 251, text: "Sinta um corpo agora, onde esse espaço nova parece?" },
+      { time: 255, text: "No peito, na cabeça?" },
+      { time: 257, text: "Na barriga?" },
+      { time: 262, text: "Fique com essa sensação." },
+      { time: 264, text: "Agora repita comigo em voz alta ou só por dentro." },
+      { time: 270, text: "Eu abro espaço na minha mente." },
+      { time: 274, text: "Eu abro espaço na minha casa e na minha rotina." },
+      { time: 279, text: "Eu mantenho o que me serve e libero o que não serve mais." },
+      { time: 283, text: "No meu espaço existir, ar, existir luz e existe lugar para um novo." },
+      { time: 291, text: "Para o dia de hoje, uma prática simples." },
+      { time: 294, text: "Escolha um pequeno espaço pra limpar." },
+      { time: 297, text: "Por 10 minutos, pode ser uma gaveta, a bolsa, a mesa de trabalho, pode ser a galeria de" },
+      { time: 303, text: "fotos do celular, os e-mails acumulados ou uma lista de contatos que não fazem mais sentido." },
+      { time: 311, text: "Pode ser uma pendência que você vai finalmente transformar em um plano de três passos." },
+      { time: 315, text: "Eu pode ser outra coisa, que só você sabe qual é." },
+      { time: 319, text: "Confino que veio primeiro, só um espaço." },
+      { time: 323, text: "Escolha agora, cada espaço limpo é uma mensagem para o cérebro, aqui, a lugar para o que" },
+      { time: 330, text: "importa." },
+      { time: 332, text: "Inspirir fundo e salte de vagar." },
+      { time: 338, text: "Mexa os dedos das mãos, dos pés e abro os olhos quando senti que é hora." },
+      { time: 345, text: "As janelas estão abertas." },
+      { time: 347, text: "Agora é só deixar entrar o que é novo." }
     ]
   }
 ];
@@ -625,8 +898,8 @@ const AUDIOS_DATA = [
 // Elementos do DOM
 const audioElement = document.getElementById('audioElement');
 const categoriesNav = document.getElementById('categoriesNav');
-const menuToggleBtn = document.getElementById('menuToggleBtn');
-const currentCategoryPill = document.getElementById('currentCategoryPill');
+const searchInput = document.getElementById('searchInput');
+const searchClearBtn = document.getElementById('searchClearBtn');
 const audiosGrid = document.getElementById('audiosGrid');
 const bottomPlayer = document.getElementById('bottomPlayer');
 const playerThumb = document.getElementById('playerThumb');
@@ -650,11 +923,64 @@ const lyricsScrollArea = document.getElementById('lyricsScrollArea');
 
 // Estado
 let selectedCategory = "todos";
+let searchQuery = "";
 let currentTrackIndex = -1;
 let isPlaying = false;
 let isLoop = false;
 let currentLyricElements = [];
 let activeLyricIndex = -1;
+
+// Palavras-chave de sentimentos/sintomas para busca inteligente
+const FEELING_TAGS = {
+  1: "manhã despertar presença energia foco começar o dia clareza",
+  2: "insegurança medo duvidar de mim confiança força recomeçar",
+  3: "merecimento dinheiro prosperidade culpa elogio ajuda aceitar",
+  4: "dinheiro abundância escassez prosperidade riqueza escolhas",
+  5: "controle ansiedade rigidez soltar fluir perfeccionismo",
+  6: "autoestima valor amor próprio rejeição comparação",
+  7: "coragem medo travado ação procastinação iniciativa",
+  8: "tristeza raiva frustração cansaço irritação emoções chorar",
+  9: "hábitos rotina procrastinação mudança neuroplasticidade",
+  10: "noite dormir insônia cansaço descanso sono desacelerar",
+  11: "dor de cabeça enxaqueca estresse tensão pressão",
+  12: "dor no corpo músculo tensão cansaço físico relaxar",
+  13: "pescoço ombros coluna travado peso estresse",
+  14: "ansiedade pânico coração acelerado medo falta de ar calma sos",
+  15: "futuro sonho desejo realização rotina calma ansiedade",
+  16: "receber abundância dinheiro merecimento medo desafio",
+  20: "culpa família pais lealdade escassez medo vergonha padrão",
+  21: "dinheiro fácil sofrimento crença trabalho duro escassez",
+  22: "alegria medo de ser feliz culpa sucesso celebração",
+  23: "família lealdade prosperar culpa contrato inconsciente"
+};
+
+function normalizeText(str) {
+  return (str || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+}
+
+// Eventos da Barra de Busca
+if (searchInput) {
+  searchInput.addEventListener('input', (e) => {
+    searchQuery = e.target.value.trim();
+    if (searchClearBtn) {
+      searchClearBtn.style.display = searchQuery ? 'flex' : 'none';
+    }
+    renderGrid();
+  });
+}
+
+if (searchClearBtn) {
+  searchClearBtn.addEventListener('click', () => {
+    searchInput.value = '';
+    searchQuery = '';
+    searchClearBtn.style.display = 'none';
+    renderGrid();
+    searchInput.focus();
+  });
+}
 
 // Renderizar Menu de Categorias
 function renderCategories() {
@@ -665,28 +991,10 @@ function renderCategories() {
     btn.innerHTML = `<span class="cat-icon">${cat.icon}</span> ${cat.name}`;
     btn.addEventListener('click', () => {
       selectedCategory = cat.id;
-      if (currentCategoryPill) {
-        currentCategoryPill.textContent = cat.name;
-      }
-      // Fecha a gaveta no celular após escolher o tema
-      if (categoriesNav.classList.contains('open')) {
-        categoriesNav.classList.remove('open');
-        menuToggleBtn.classList.remove('active');
-        menuToggleBtn.setAttribute('aria-expanded', 'false');
-      }
       renderCategories();
       renderGrid();
     });
     categoriesNav.appendChild(btn);
-  });
-}
-
-// Controle do Menu Hambúrguer (Mobile)
-if (menuToggleBtn) {
-  menuToggleBtn.addEventListener('click', () => {
-    const isOpen = categoriesNav.classList.toggle('open');
-    menuToggleBtn.classList.toggle('active', isOpen);
-    menuToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
   });
 }
 
@@ -710,92 +1018,126 @@ function isAudioUnlocked(item) {
   return false;
 }
 
-// Renderizar Grade de Cards
+// Renderizar Seções e Faixas (Estilo Spotify)
 function renderGrid() {
   audiosGrid.innerHTML = '';
 
+  const q = normalizeText(searchQuery);
+
   const filtered = AUDIOS_DATA.filter(item => {
-    if (selectedCategory === "todos") return true;
-    return item.category === selectedCategory;
+    const matchesCategory = selectedCategory === "todos" || item.category === selectedCategory;
+    if (!matchesCategory) return false;
+
+    if (!q) return true;
+    const searchable = normalizeText(
+      `${item.title} ${item.subtitle} ${item.categoryLabel} ${FEELING_TAGS[item.id] || ""}`
+    );
+    return searchable.includes(q);
   });
 
-  filtered.forEach((item) => {
-    const realIndex = AUDIOS_DATA.findIndex(a => a.id === item.id);
-    const card = document.createElement('div');
-    const unlocked = isAudioUnlocked(item);
-    const isCurrentActive = currentTrackIndex === realIndex && isPlaying;
-    
-    card.className = `audio-card ${unlocked ? '' : 'is-coming-soon'} ${isCurrentActive ? 'active' : ''}`;
-    card.id = `card-${realIndex}`;
+  if (filtered.length === 0) {
+    audiosGrid.innerHTML = `
+      <div class="empty-search-state">
+        <h3>Nenhum áudio encontrado 🌸</h3>
+        <p>Tente buscar por outro sentimento ou palavra (ex: <em>ansiedade, calma, dinheiro, dor, sono</em>).</p>
+      </div>
+    `;
+    return;
+  }
 
-    // Status / Badges no topo do Card
-    let topBadgeHtml = '';
-    const isLocalPreview = window.location.protocol === 'file:' || 
-                           window.location.hostname === 'localhost' || 
-                           window.location.hostname === '127.0.0.1';
+  const isLocalPreview = window.location.protocol === 'file:' ||
+                         window.location.hostname === 'localhost' ||
+                         window.location.hostname === '127.0.0.1';
 
-    if (item.isPremium) {
-      topBadgeHtml = isLocalPreview && item.src 
-        ? `<span class="card-status-badge badge-ready">👑 Teste Liberado</span>`
-        : `<span class="card-status-badge badge-premium">👑 Exclusivo</span>`;
-    } else if (!unlocked) {
-      if (item.releaseDateLabel) {
-        topBadgeHtml = `<span class="card-status-badge badge-soon">📅 Em ${item.releaseDateLabel}</span>`;
-      } else {
-        topBadgeHtml = `<span class="card-status-badge badge-soon">✨ Em breve</span>`;
-      }
-    } else if (item.defaultLoop) {
-      topBadgeHtml = `<span class="card-status-badge badge-loop">🔁 Repetição</span>`;
-    } else {
-      topBadgeHtml = `<span class="card-status-badge badge-ready">Ativo</span>`;
-    }
+  const sectionsToRender = CATEGORIES.filter(cat =>
+    cat.id !== "todos" && (selectedCategory === "todos" || selectedCategory === cat.id)
+  );
 
-    const showLock = item.isPremium && !(isLocalPreview && item.src);
+  sectionsToRender.forEach(cat => {
+    const itemsInCat = filtered.filter(item => item.category === cat.id);
+    if (itemsInCat.length === 0) return;
 
-    const playBtnIcon = showLock
-      ? `<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/></svg>`
-      : (isCurrentActive 
-          ? '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>'
-          : '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>');
+    const sectionEl = document.createElement('section');
+    sectionEl.className = 'theme-section';
 
-    let durationLabel = 'Áudio em produção';
-    if (showLock) {
-      durationLabel = '👑 Assinatura • Desbloquear';
-    } else if (unlocked) {
-      durationLabel = item.duration;
-    } else if (item.releaseDateLabel) {
-      durationLabel = `Liberação em ${item.releaseDateLabel}`;
-    }
-
-    card.innerHTML = `
-      ${topBadgeHtml}
-      <button class="card-play-btn ${showLock ? 'card-lock-btn' : ''}" aria-label="${showLock ? 'Desbloquear' : 'Tocar'} ${item.title}">
-        ${playBtnIcon}
-      </button>
-      <div class="card-meta-tag">${item.categoryLabel}</div>
-      <div class="card-title">${item.title}</div>
-      <div class="card-subtitle">${item.subtitle}</div>
-      <div class="card-duration">${durationLabel}</div>
+    const countLabel = itemsInCat.length === 1 ? '1 áudio' : `${itemsInCat.length} áudios`;
+    sectionEl.innerHTML = `
+      <div class="theme-section-header">
+        <h2 class="theme-section-title"><span>${cat.icon}</span> ${cat.name}</h2>
+        <span class="theme-section-count">${countLabel}</span>
+      </div>
+      <div class="track-list"></div>
     `;
 
-    card.addEventListener('click', () => {
-      // Se tiver arquivo de áudio carregado e estiver desbloqueado, toca direto!
-      if (unlocked && item.src) {
-        playTrack(realIndex);
-        return;
-      }
+    const trackListEl = sectionEl.querySelector('.track-list');
+
+    itemsInCat.forEach((item) => {
+      const realIndex = AUDIOS_DATA.findIndex(a => a.id === item.id);
+      const row = document.createElement('div');
+      const unlocked = isAudioUnlocked(item);
+      const isCurrentActive = currentTrackIndex === realIndex && isPlaying;
+
+      row.className = `track-row ${unlocked ? '' : 'is-coming-soon'} ${isCurrentActive ? 'active' : ''}`;
+      row.id = `card-${realIndex}`;
+
+      let badgeHtml = '';
       if (item.isPremium) {
-        showPremiumModal(item);
-        return;
+        badgeHtml = isLocalPreview && item.src
+          ? `<span class="track-row-badge badge-ready">👑 Teste</span>`
+          : `<span class="track-row-badge badge-premium">👑 Exclusivo</span>`;
+      } else if (!unlocked) {
+        badgeHtml = item.releaseDateLabel
+          ? `<span class="track-row-badge badge-soon">📅 ${item.releaseDateLabel}</span>`
+          : `<span class="track-row-badge badge-soon">✨ Em breve</span>`;
+      } else if (item.defaultLoop) {
+        badgeHtml = `<span class="track-row-badge badge-loop">🔁</span>`;
+      } else {
+        badgeHtml = `<span class="track-row-badge badge-ready">Ativo</span>`;
       }
-      if (!unlocked || !item.src) {
-        showComingSoonToast(item.title, item.releaseDateLabel);
-        return;
-      }
-      playTrack(realIndex);
+
+      const showLock = item.isPremium && !(isLocalPreview && item.src);
+      const playBtnIcon = showLock
+        ? `<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/></svg>`
+        : (isCurrentActive
+            ? '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>'
+            : '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>');
+
+      const durationText = showLock ? '👑' : (unlocked ? item.duration : '--:--');
+
+      row.innerHTML = `
+        <button class="track-play-btn ${showLock ? 'card-lock-btn' : ''}" aria-label="${showLock ? 'Desbloquear' : 'Tocar'} ${item.title}">
+          ${playBtnIcon}
+        </button>
+        <div class="track-row-info">
+          <div class="track-row-title">${item.title}</div>
+          <div class="track-row-subtitle">${item.subtitle}</div>
+        </div>
+        <div class="track-row-right">
+          ${badgeHtml}
+          <span class="track-row-duration">${durationText}</span>
+        </div>
+      `;
+
+      row.addEventListener('click', () => {
+        if (unlocked && item.src) {
+          playTrack(realIndex);
+          return;
+        }
+        if (item.isPremium) {
+          showPremiumModal(item);
+          return;
+        }
+        if (!unlocked || !item.src) {
+          showComingSoonToast(item.title, item.releaseDateLabel);
+          return;
+        }
+        playTrack(realIndex);
+      });
+
+      trackListEl.appendChild(row);
     });
 
-    audiosGrid.appendChild(card);
+    audiosGrid.appendChild(sectionEl);
   });
 }
 
@@ -923,7 +1265,8 @@ function updateActiveCards() {
   AUDIOS_DATA.forEach((item, idx) => {
     const card = document.getElementById(`card-${idx}`);
     if (!card) return;
-    const playBtnSvg = card.querySelector('.card-play-btn svg');
+    const playBtnSvg = card.querySelector('.track-play-btn svg');
+    if (!playBtnSvg) return;
     if (idx === currentTrackIndex && isPlaying) {
       card.classList.add('active');
       playBtnSvg.innerHTML = `
@@ -932,7 +1275,9 @@ function updateActiveCards() {
       `;
     } else {
       card.classList.remove('active');
-      playBtnSvg.innerHTML = `<polygon points="5 3 19 12 5 21 5 3"></polygon>`;
+      if (!card.querySelector('.card-lock-btn')) {
+        playBtnSvg.innerHTML = `<polygon points="5 3 19 12 5 21 5 3"></polygon>`;
+      }
     }
   });
 }
