@@ -1358,22 +1358,7 @@ body {
   transform: scale(1.06);
 }
 
-.categories-nav {
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    overflow-x: auto;
-    gap: 8px;
-    padding: 4px 28px 8px 2px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
-    mask-image: linear-gradient(to right, black 85%, transparent 100%);
-  }
-
-  .categories-nav::-webkit-scrollbar {
-    display: none;
-  }
+  /* Menu de temas expansível no celular */
 
   .category-pill {
     padding: 8px 14px;
