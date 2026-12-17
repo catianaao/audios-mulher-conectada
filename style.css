@@ -196,6 +196,14 @@ body {
   border-radius: 12px;
 }
 
+.categories-wrapper {
+  position: relative;
+}
+
+.categories-scroll-hint {
+  display: none;
+}
+
 .categories-nav {
   display: flex;
   align-items: center;
@@ -1256,8 +1264,57 @@ body {
     margin-bottom: 16px;
   }
 
+  .categories-scroll-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-54%);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(212, 118, 146, 0.35);
+    background: rgba(255, 245, 248, 0.94);
+    color: var(--rose-deep, #b04b6c);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    z-index: 2;
+  }
+
+  .lyrics-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .lyrics-play-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: inherit;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
   /* Pílulas horizontais deslizáveis estilo Spotify no celular */
-  .categories-nav {
+  .categories-wrapper {
+  position: relative;
+}
+
+.categories-scroll-hint {
+  display: none;
+}
+
+.categories-nav {
     display: flex;
     flex-wrap: nowrap;
     justify-content: flex-start;

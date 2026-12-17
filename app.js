@@ -691,6 +691,8 @@ const AUDIOS_DATA = [
     duration: "05:30",
     defaultLoop: false,
     available: false,
+    releaseDate: "2026-12-23T00:00:00-03:00",
+    releaseDateLabel: "23 de Dezembro",
     lyrics: [
       { time: 0, text: "Hoje é dia de encerrar o que passou." },
       { time: 4, text: "Imagine uma mochila nas suas costas, pesada, carregada com tudo que você viveu neste último" },
@@ -764,6 +766,8 @@ const AUDIOS_DATA = [
     duration: "04:56",
     defaultLoop: false,
     available: false,
+    releaseDate: "2026-12-30T00:00:00-03:00",
+    releaseDateLabel: "30 de Dezembro",
     lyrics: [
       { time: 0, text: "Hoje a dia de reconhecer o caminho que você já fez." },
       { time: 5, text: "Imagine que você acabou de chegar a um mirante, depois de uma subida longa." },
@@ -827,6 +831,8 @@ const AUDIOS_DATA = [
     duration: "05:53",
     defaultLoop: false,
     available: false,
+    releaseDate: "2027-01-06T00:00:00-03:00",
+    releaseDateLabel: "06 de Janeiro",
     lyrics: [
       { time: 0, text: "Hoje é dia de limpar o seu espaço." },
       { time: 4, text: "Imagine uma casa que ficou fechada por muito tempo." },
@@ -903,6 +909,9 @@ const playerTitle = document.getElementById('playerTitle');
 const playerSubtitle = document.getElementById('playerSubtitle');
 const btnMainPlay = document.getElementById('btnMainPlay');
 const mainPlayIcon = document.getElementById('mainPlayIcon');
+const btnLyricsPlay = document.getElementById('btnLyricsPlay');
+const lyricsPlayIcon = document.getElementById('lyricsPlayIcon');
+const btnScrollCategories = document.getElementById('btnScrollCategories');
 const btnLoop = document.getElementById('btnLoop');
 const btnLyrics = document.getElementById('btnLyrics');
 const progressBar = document.getElementById('progressBar');
@@ -1245,13 +1254,17 @@ function togglePlayPause() {
 function setPlayState(playing) {
   isPlaying = playing;
   if (playing) {
-    mainPlayIcon.innerHTML = `
+    const pauseSvg = `
       <rect x="6" y="4" width="4" height="16"></rect>
       <rect x="14" y="4" width="4" height="16"></rect>
     `;
+    mainPlayIcon.innerHTML = pauseSvg;
+    if (lyricsPlayIcon) lyricsPlayIcon.innerHTML = pauseSvg;
     playerThumb.classList.add('playing');
   } else {
-    mainPlayIcon.innerHTML = `<polygon points="5 3 19 12 5 21 5 3"></polygon>`;
+    const playSvg = `<polygon points="5 3 19 12 5 21 5 3"></polygon>`;
+    mainPlayIcon.innerHTML = playSvg;
+    if (lyricsPlayIcon) lyricsPlayIcon.innerHTML = playSvg;
     playerThumb.classList.remove('playing');
   }
   updateActiveCards();
@@ -1417,6 +1430,14 @@ btnLyrics.addEventListener('click', openLyrics);
 btnCloseLyrics.addEventListener('click', closeLyrics);
 lyricsBackdrop.addEventListener('click', closeLyrics);
 btnMainPlay.addEventListener('click', togglePlayPause);
+if (btnLyricsPlay) {
+  btnLyricsPlay.addEventListener('click', togglePlayPause);
+}
+if (btnScrollCategories && categoriesNav) {
+  btnScrollCategories.addEventListener('click', () => {
+    categoriesNav.scrollBy({ left: 160, behavior: 'smooth' });
+  });
+}
 
 // Inicia aplicação
 renderCategories();
