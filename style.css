@@ -200,10 +200,6 @@ body {
   position: relative;
 }
 
-.mobile-menu-btn {
-  display: none;
-}
-
 .track-share-btn {
   background: transparent;
   border: 1px solid rgba(212, 118, 146, 0.35);
@@ -1333,10 +1329,6 @@ body {
   /* Pílulas horizontais deslizáveis estilo Spotify no celular */
   .categories-wrapper {
   position: relative;
-}
-
-.mobile-menu-btn {
-  display: none;
 }
 
 .track-share-btn {
