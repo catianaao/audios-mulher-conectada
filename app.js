@@ -911,7 +911,7 @@ const btnMainPlay = document.getElementById('btnMainPlay');
 const mainPlayIcon = document.getElementById('mainPlayIcon');
 const btnLyricsPlay = document.getElementById('btnLyricsPlay');
 const lyricsPlayIcon = document.getElementById('lyricsPlayIcon');
-const btnScrollCategories = document.getElementById('btnScrollCategories');
+const btnMobileMenu = document.getElementById('btnMobileMenu');
 const btnLoop = document.getElementById('btnLoop');
 const btnLyrics = document.getElementById('btnLyrics');
 const progressBar = document.getElementById('progressBar');
@@ -996,6 +996,8 @@ function renderCategories() {
     btn.innerHTML = `<span class="cat-icon">${cat.icon}</span> ${cat.name}`;
     btn.addEventListener('click', () => {
       selectedCategory = cat.id;
+      if (categoriesNav) categoriesNav.classList.remove('open');
+      if (btnMobileMenu) btnMobileMenu.setAttribute('aria-expanded', 'false');
       renderCategories();
       renderGrid();
     });
@@ -1034,8 +1036,9 @@ function renderGrid() {
     if (!matchesCategory) return false;
 
     if (!q) return true;
+    const lyricsText = Array.isArray(item.lyrics) ? item.lyrics.map(l => l.text).join(" ") : "";
     const searchable = normalizeText(
-      `${item.title} ${item.subtitle} ${item.categoryLabel} ${FEELING_TAGS[item.id] || ""}`
+      `${item.title} ${item.subtitle} ${item.categoryLabel} ${FEELING_TAGS[item.id] || ""} ${lyricsText}`
     );
     return searchable.includes(q);
   });
@@ -1108,6 +1111,18 @@ function renderGrid() {
             : '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>');
 
       const durationText = showLock ? '👑' : (unlocked ? item.duration : '--:--');
+      const canShare = unlocked && !item.isPremium && item.src;
+      const shareBtnHtml = canShare
+        ? `<button class="track-share-btn" data-share-id="${item.id}" title="Compartilhar link deste áudio" aria-label="Compartilhar ${item.title}">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+          </button>`
+        : '';
 
       row.innerHTML = `
         <button class="track-play-btn ${showLock ? 'card-lock-btn' : ''}" aria-label="${showLock ? 'Desbloquear' : 'Tocar'} ${item.title}">
@@ -1118,10 +1133,19 @@ function renderGrid() {
           <div class="track-row-subtitle">${item.subtitle}</div>
         </div>
         <div class="track-row-right">
+          ${shareBtnHtml}
           ${badgeHtml}
           <span class="track-row-duration">${durationText}</span>
         </div>
       `;
+
+      const shareBtn = row.querySelector('.track-share-btn');
+      if (shareBtn) {
+        shareBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          shareAudioLink(item);
+        });
+      }
 
       row.addEventListener('click', () => {
         if (unlocked && item.src) {
@@ -1433,16 +1457,50 @@ btnMainPlay.addEventListener('click', togglePlayPause);
 if (btnLyricsPlay) {
   btnLyricsPlay.addEventListener('click', togglePlayPause);
 }
-if (btnScrollCategories && categoriesNav) {
-  btnScrollCategories.addEventListener('click', () => {
-    categoriesNav.scrollBy({ left: 160, behavior: 'smooth' });
+if (btnMobileMenu && categoriesNav) {
+  btnMobileMenu.addEventListener('click', () => {
+    const isOpen = categoriesNav.classList.toggle('open');
+    btnMobileMenu.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
   });
+}
+
+function shareAudioLink(item) {
+  const url = `${window.location.origin}${window.location.pathname}?audio=${item.id}`;
+  if (navigator.share) {
+    navigator.share({ title: item.title, text: `Ouça "${item.title}" — Mulher Conectada`, url }).catch(() => {});
+    return;
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(() => {
+      const toast = document.createElement('div');
+      toast.className = 'toast-notification';
+      toast.innerHTML = `🔗 Link de <strong>"${item.title}"</strong> copiado! 🌸`;
+      document.body.appendChild(toast);
+      setTimeout(() => toast.classList.add('show'), 10);
+      setTimeout(() => { toast.classList.remove('show'); setTimeout(() => toast.remove(), 400); }, 2800);
+    }).catch(() => {});
+  }
+}
+
+function openSharedAudioFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const audioId = parseInt(params.get('audio'), 10);
+  if (!audioId) return;
+  const idx = AUDIOS_DATA.findIndex(a => a.id === audioId);
+  if (idx === -1) return;
+  const item = AUDIOS_DATA[idx];
+  if (isAudioUnlocked(item) && !item.isPremium && item.src) {
+    playTrack(idx);
+    const card = document.getElementById(`card-${idx}`);
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
 }
 
 // Inicia aplicação
 renderCategories();
 renderGrid();
 setupCreatorDashboard();
+openSharedAudioFromUrl();
 
 // =========================================
 // Painel da Criadora (Visível apenas localmente)

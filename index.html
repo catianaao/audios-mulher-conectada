@@ -44,12 +44,19 @@
         <button id="searchClearBtn" class="search-clear-btn" aria-label="Limpar busca" style="display: none;">✕</button>
       </div>
 
-      <!-- Menu de Temas / Categorias (Pílulas estilo Spotify) -->
+      <!-- Menu de Temas / Categorias -->
       <div class="categories-wrapper">
+        <button class="mobile-menu-btn" id="btnMobileMenu" aria-label="Abrir menu de temas" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Temas</span>
+        </button>
         <nav class="categories-nav" id="categoriesNav">
           <!-- Pílulas de filtro geradas dinamicamente via JS -->
         </nav>
-        <button class="categories-scroll-hint" id="btnScrollCategories" aria-label="Ver mais temas" title="Ver mais temas">›</button>
       </div>
     </header>
 

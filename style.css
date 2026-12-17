@@ -200,8 +200,27 @@ body {
   position: relative;
 }
 
-.categories-scroll-hint {
+.mobile-menu-btn {
   display: none;
+}
+
+.track-share-btn {
+  background: transparent;
+  border: 1px solid rgba(212, 118, 146, 0.35);
+  color: var(--rose-deep, #b04b6c);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.track-share-btn:hover {
+  background: rgba(212, 118, 146, 0.14);
+  transform: scale(1.06);
 }
 
 .categories-nav {
@@ -1264,26 +1283,32 @@ body {
     margin-bottom: 16px;
   }
 
-  .categories-scroll-hint {
-    display: flex;
+  .mobile-menu-btn {
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-54%);
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    border: 1px solid rgba(212, 118, 146, 0.35);
-    background: rgba(255, 245, 248, 0.94);
+    gap: 8px;
+    margin: 6px auto 0;
+    padding: 9px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(212, 118, 146, 0.4);
+    background: rgba(255, 245, 248, 0.9);
     color: var(--rose-deep, #b04b6c);
-    font-size: 1.25rem;
-    font-weight: 700;
-    line-height: 1;
+    font-size: 0.9rem;
+    font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
-    z-index: 2;
+  }
+
+  .categories-nav {
+    display: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .categories-nav.open {
+    display: flex;
   }
 
   .lyrics-header-actions {
@@ -1310,8 +1335,27 @@ body {
   position: relative;
 }
 
-.categories-scroll-hint {
+.mobile-menu-btn {
   display: none;
+}
+
+.track-share-btn {
+  background: transparent;
+  border: 1px solid rgba(212, 118, 146, 0.35);
+  color: var(--rose-deep, #b04b6c);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.track-share-btn:hover {
+  background: rgba(212, 118, 146, 0.14);
+  transform: scale(1.06);
 }
 
 .categories-nav {
